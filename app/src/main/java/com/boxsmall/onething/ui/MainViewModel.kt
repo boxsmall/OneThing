@@ -6,6 +6,8 @@ import androidx.lifecycle.viewModelScope
 import com.boxsmall.onething.AppContainer
 import com.boxsmall.onething.data.settings.AppSettings
 import com.boxsmall.onething.domain.GoalSnapshot
+import com.boxsmall.onething.domain.CompletionFeedback
+import kotlinx.coroutines.CancellationException
 import java.time.LocalDate
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -21,6 +23,7 @@ data class MainUiState(
     val history: List<GoalSnapshot> = emptyList(),
     val operationInProgress: Boolean = false,
     val showCelebration: Boolean = false,
+    val completionFeedback: CompletionFeedback? = null,
     val message: String? = null,
 )
 
@@ -44,6 +47,7 @@ class MainViewModel(
             history = history,
             operationInProgress = transient.operationInProgress,
             showCelebration = transient.showCelebration,
+            completionFeedback = transient.completionFeedback,
             message = transient.message,
         )
     }.stateIn(
@@ -66,18 +70,19 @@ class MainViewModel(
         reminderEnabled: Boolean,
         reminderHour: Int,
         reminderMinute: Int,
+        iconKey: String = "other",
     ) = launchOperation {
         container.settingsStore.updateReminder(
             enabled = reminderEnabled,
             hour = reminderHour,
             minute = reminderMinute,
         )
-        container.goalRepository.createGoal(name)
+        container.goalRepository.createGoal(name, iconKey)
     }
 
     fun completeToday() = launchOperation {
-        if (container.goalRepository.completeToday()) {
-            transientState.value = TransientState(showCelebration = true)
+        container.goalRepository.completeTodayWithFeedback()?.let { feedback ->
+            transientState.value = TransientState(showCelebration = true, completionFeedback = feedback)
         }
     }
 
@@ -94,6 +99,10 @@ class MainViewModel(
         check(container.goalRepository.renameActiveGoal(name)) { "当前目标不存在" }
     }
 
+    fun updateGoalIcon(iconKey: String) = launchOperation {
+        check(container.goalRepository.updateActiveIcon(iconKey)) { "当前目标不存在" }
+    }
+
     fun updateReminder(enabled: Boolean, hour: Int, minute: Int) = launchOperation {
         container.settingsStore.updateReminder(enabled, hour, minute)
     }
@@ -103,9 +112,9 @@ class MainViewModel(
     }
 
     private fun launchOperation(block: suspend () -> Unit) {
-        if (transientState.value.operationInProgress) return
+        if (transientState.value.operationInProgress || transientState.value.showCelebration) return
+        transientState.value = TransientState(operationInProgress = true)
         viewModelScope.launch {
-            transientState.value = TransientState(operationInProgress = true)
             runCatching { block() }
                 .onSuccess {
                     if (!transientState.value.showCelebration) {
@@ -113,6 +122,7 @@ class MainViewModel(
                     }
                 }
                 .onFailure { error ->
+                    if (error is CancellationException) throw error
                     transientState.value = TransientState(
                         message = error.message ?: "操作失败，请重试",
                     )
@@ -123,6 +133,7 @@ class MainViewModel(
     private data class TransientState(
         val operationInProgress: Boolean = false,
         val showCelebration: Boolean = false,
+        val completionFeedback: CompletionFeedback? = null,
         val message: String? = null,
     )
 

@@ -1,0 +1,685 @@
+{
+  "session": "id-mtzb1mid-c3oi9v56",
+  "pages": {
+    "main": "0:1",
+    "motion": "5:3",
+    "system": "5:4"
+  },
+  "colors": {
+    "Paper": "VariableID:5:6",
+    "Ink": "VariableID:5:7",
+    "Muted": "VariableID:5:8",
+    "Green": "VariableID:5:9",
+    "GreenSoft": "VariableID:5:10",
+    "Yellow": "VariableID:5:11",
+    "LogoYellow": "VariableID:5:12",
+    "Glow": "VariableID:5:13",
+    "Danger": "VariableID:5:14",
+    "Border": "VariableID:5:15",
+    "White": "VariableID:5:16"
+  },
+  "styles": {
+    "Display": "S:3b83527a9c993c58cc2ae6ced7478d9485a161cf,",
+    "H1": "S:0416bd059bf4c2f070e2612b68f6da52274b09d7,",
+    "H2": "S:e361a1301457f72e9802f0de7a0d7ad7777ad279,",
+    "Title": "S:76f675e13a4cd3609ed73c9942499e73bdaa8851,",
+    "Body": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,",
+    "Large": "S:e218013eab93229af0bfa3bca3c9acab2d763877,",
+    "Label": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,",
+    "Caption": "S:2b87376c466734013f781833216b343656c7abb7,"
+  },
+  "components": {
+    "Primary": {
+      "id": "5:29",
+      "property": "文案#5:0"
+    },
+    "Pending": {
+      "id": "5:31",
+      "property": "文案#5:1"
+    },
+    "Danger": {
+      "id": "5:33",
+      "property": "文案#5:2"
+    },
+    "Neutral": {
+      "id": "5:35",
+      "property": "文案#5:3"
+    },
+    "LogoGreen": {
+      "id": "5:40"
+    },
+    "LogoYellow": {
+      "id": "5:44"
+    },
+    "LogoSuccess": {
+      "id": "5:49"
+    },
+    "Back": {
+      "id": "5:52"
+    },
+    "Check": {
+      "id": "5:55"
+    },
+    "SwitchOn": {
+      "id": "5:59"
+    },
+    "SwitchOff": {
+      "id": "5:63"
+    },
+    "SystemStatus": {
+      "id": "9:2750"
+    }
+  },
+  "screens": {
+    "welcome": "5:65",
+    "create": "5:80",
+    "home": "5:106",
+    "done": "5:149",
+    "interrupted": "5:191",
+    "record": "5:234",
+    "settings": "5:357",
+    "end": "5:389",
+    "result": "5:410",
+    "historySettings": "5:427",
+    "historyResult": "5:454",
+    "historyCreate": "5:481",
+    "motionFirst": "5:508",
+    "motionOrdinary": "5:522",
+    "motion3": "5:536",
+    "motion7": "5:550",
+    "motion30": "5:564",
+    "settingsOff": "5:578",
+    "homeFirst": "6:763",
+    "about": "6:806",
+    "time": "6:829",
+    "rename": "6:849",
+    "createOff": "6:869",
+    "invalid": "6:895",
+    "feedbackFirst": "6:1495",
+    "feedbackOrdinary": "6:1623",
+    "doneFirst": "6:1751",
+    "motionDone1": "6:1793",
+    "motionDone8": "6:1835",
+    "motionDone3": "6:1877",
+    "motionDone7": "6:1919",
+    "motionDone30": "6:1961",
+    "denied": "6:2003",
+    "startup": "38:14523",
+    "iconPickerCreate": "53:14921",
+    "iconPickerSettings": "53:14979"
+  },
+  "links": [
+    {
+      "id": "5:77",
+      "target": "create"
+    },
+    {
+      "id": "5:92",
+      "target": "createOff"
+    },
+    {
+      "id": "5:97",
+      "target": "time"
+    },
+    {
+      "id": "5:102",
+      "target": "home"
+    },
+    {
+      "id": "5:104",
+      "target": "historyCreate"
+    },
+    {
+      "id": "5:113",
+      "target": "settings"
+    },
+    {
+      "id": "5:145",
+      "target": "motionOrdinary"
+    },
+    {
+      "id": "5:147",
+      "target": "record"
+    },
+    {
+      "id": "5:423",
+      "target": "create"
+    },
+    {
+      "id": "5:425",
+      "target": "historyResult"
+    },
+    {
+      "id": "5:433",
+      "target": "settings"
+    },
+    {
+      "id": "5:452",
+      "target": "settings"
+    },
+    {
+      "id": "5:460",
+      "target": "result"
+    },
+    {
+      "id": "5:479",
+      "target": "result"
+    },
+    {
+      "id": "5:487",
+      "target": "create"
+    },
+    {
+      "id": "5:506",
+      "target": "create"
+    },
+    {
+      "id": "5:508",
+      "target": "done",
+      "timeout": 1.8
+    },
+    {
+      "id": "5:522",
+      "target": "done",
+      "timeout": 1.8
+    },
+    {
+      "id": "5:536",
+      "target": "done",
+      "timeout": 1.8
+    },
+    {
+      "id": "5:550",
+      "target": "done",
+      "timeout": 1.8
+    },
+    {
+      "id": "5:564",
+      "target": "done",
+      "timeout": 1.8
+    },
+    {
+      "id": "5:584",
+      "target": "done"
+    },
+    {
+      "id": "5:587",
+      "target": "rename"
+    },
+    {
+      "id": "5:590",
+      "target": "time"
+    },
+    {
+      "id": "5:593",
+      "target": "settings"
+    },
+    {
+      "id": "5:598",
+      "target": "historySettings"
+    },
+    {
+      "id": "5:601",
+      "target": "end"
+    },
+    {
+      "id": "5:604",
+      "target": "about"
+    },
+    {
+      "id": "5:608",
+      "target": "done"
+    },
+    {
+      "id": "6:812",
+      "target": "settings"
+    },
+    {
+      "id": "6:827",
+      "target": "settings"
+    },
+    {
+      "id": "6:835",
+      "target": "settings"
+    },
+    {
+      "id": "6:845",
+      "target": "settings"
+    },
+    {
+      "id": "6:847",
+      "target": "settings"
+    },
+    {
+      "id": "6:855",
+      "target": "settings"
+    },
+    {
+      "id": "6:865",
+      "target": "settings"
+    },
+    {
+      "id": "6:867",
+      "target": "settings"
+    },
+    {
+      "id": "6:907",
+      "target": "createOff"
+    },
+    {
+      "id": "6:912",
+      "target": "time"
+    },
+    {
+      "id": "6:917",
+      "target": "home"
+    },
+    {
+      "id": "6:919",
+      "target": "historyCreate"
+    },
+    {
+      "id": "6:2009",
+      "target": "settingsOff"
+    },
+    {
+      "id": "6:2016",
+      "target": "homeFirst"
+    },
+    {
+      "id": "6:2018",
+      "target": "settingsOff"
+    }
+  ],
+  "collection": {
+    "ok": true,
+    "collectionId": "VariableCollectionId:5:5",
+    "defaultModeId": "5:0",
+    "name": "一件 · 颜色"
+  },
+  "systemBoard": "5:26",
+  "motionNodes": {
+    "motionFirst": {
+      "frame": "5:508",
+      "mark": "6:616",
+      "body": "5:512",
+      "detached": true,
+      "particles": [
+        "6:712",
+        "6:729"
+      ],
+      "animated": true,
+      "glow": "15:3377",
+      "trails": [
+        "29:528",
+        "29:640",
+        "29:756"
+      ],
+      "inkBaseBounds": {
+        "x": 78.70370483398438,
+        "y": 36.310150146484375,
+        "width": 85.64814758300781,
+        "height": 172.023193359375
+      }
+    },
+    "motionOrdinary": {
+      "frame": "5:522",
+      "mark": "6:921",
+      "body": "5:526",
+      "detached": true,
+      "particles": [
+        "6:1005",
+        "6:1022"
+      ],
+      "animated": true,
+      "glow": "15:3505",
+      "trails": [
+        "29:1260",
+        "29:1372",
+        "29:1488"
+      ],
+      "inkBaseBounds": {
+        "x": 78.70370483398438,
+        "y": 36.310150146484375,
+        "width": 85.64814758300781,
+        "height": 172.023193359375
+      }
+    },
+    "motion3": {
+      "frame": "5:536",
+      "mark": "6:1039",
+      "body": "5:540",
+      "detached": true,
+      "particles": [
+        "6:1123",
+        "6:1140",
+        "6:1157"
+      ],
+      "animated": true,
+      "glow": "15:3633",
+      "trails": [
+        "29:1867",
+        "29:1979",
+        "29:2095"
+      ],
+      "inkBaseBounds": {
+        "x": 78.70370483398438,
+        "y": 36.310150146484375,
+        "width": 85.64814758300781,
+        "height": 172.023193359375
+      }
+    },
+    "motion7": {
+      "frame": "5:550",
+      "mark": "6:1174",
+      "body": "5:554",
+      "detached": true,
+      "particles": [
+        "6:1258",
+        "6:1275",
+        "6:1292",
+        "6:1309"
+      ],
+      "animated": true,
+      "glow": "15:3761",
+      "trails": [
+        "29:2474",
+        "29:2586",
+        "29:2702"
+      ],
+      "inkBaseBounds": {
+        "x": 78.70370483398438,
+        "y": 36.310150146484375,
+        "width": 85.64814758300781,
+        "height": 172.023193359375
+      }
+    },
+    "motion30": {
+      "frame": "5:564",
+      "mark": "6:1326",
+      "body": "5:568",
+      "detached": true,
+      "particles": [
+        "6:1410",
+        "6:1427",
+        "6:1444",
+        "6:1461",
+        "6:1478"
+      ],
+      "animated": true,
+      "glow": "15:3889",
+      "trails": [
+        "29:3081",
+        "29:3193",
+        "29:3309"
+      ],
+      "inkBaseBounds": {
+        "x": 78.70370483398438,
+        "y": 36.310150146484375,
+        "width": 85.64814758300781,
+        "height": 172.023193359375
+      }
+    },
+    "feedbackFirst": {
+      "frame": "6:1495",
+      "body": "6:1499",
+      "mark": "6:1501",
+      "detached": true,
+      "particles": [
+        "6:1505",
+        "6:1506"
+      ],
+      "animated": true,
+      "glow": "15:4017",
+      "trails": [
+        "29:3688",
+        "29:3800",
+        "29:3916"
+      ],
+      "inkBaseBounds": {
+        "x": 78.70370483398438,
+        "y": 36.310150146484375,
+        "width": 85.64814758300781,
+        "height": 172.023193359375
+      }
+    },
+    "feedbackOrdinary": {
+      "frame": "6:1623",
+      "body": "6:1627",
+      "mark": "6:1629",
+      "detached": true,
+      "particles": [
+        "6:1633",
+        "6:1634"
+      ],
+      "animated": true,
+      "glow": "15:4145",
+      "trails": [
+        "29:4295",
+        "29:4407",
+        "29:4523"
+      ],
+      "inkBaseBounds": {
+        "x": 78.70370483398438,
+        "y": 36.310150146484375,
+        "width": 85.64814758300781,
+        "height": 172.023193359375
+      }
+    }
+  },
+  "reactionCount": 70,
+  "guide": "9:3141",
+  "startup": {
+    "id": "38:14523",
+    "body": "38:14527",
+    "mark": "38:14529",
+    "title": "38:14532",
+    "subtitle": "38:14533"
+  },
+  "goalIcons": {
+    "components": {
+      "walk": "53:14808",
+      "read": "53:14812",
+      "sleep": "53:14816",
+      "water": "53:14820",
+      "stretch": "53:14825",
+      "study": "53:14829",
+      "medicine": "53:14833",
+      "other": "53:14837"
+    },
+    "fields": {
+      "create": "53:14839",
+      "createOff": "53:14846",
+      "invalid": "53:14853",
+      "settings": "53:14860",
+      "settingsOff": "53:14867"
+    },
+    "reactions": [
+      {
+        "nodeId": "53:14939",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "5:80",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:14976",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "5:80",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:14997",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "5:357",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:15034",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "5:357",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:14839",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "53:14921",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:14846",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "53:14921",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:14853",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "53:14921",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:14860",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "53:14979",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "53:14867",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "53:14979",
+                "navigation": "NAVIGATE",
+                "transition": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updated": [
+      "create",
+      "createOff",
+      "invalid",
+      "settings",
+      "settingsOff",
+      "home",
+      "homeFirst",
+      "done",
+      "doneFirst",
+      "interrupted",
+      "motionDone1",
+      "motionDone8",
+      "motionDone3",
+      "motionDone7",
+      "motionDone30",
+      "historySettings",
+      "historyCreate",
+      "historyResult",
+      "iconPickerCreate",
+      "iconPickerSettings"
+    ],
+    "board": "53:14802"
+  }
+}

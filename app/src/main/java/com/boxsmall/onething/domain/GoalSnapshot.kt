@@ -8,6 +8,7 @@ data class GoalSnapshot(
     val startDate: LocalDate,
     val endDate: LocalDate?,
     val completionDates: Set<LocalDate>,
+    val iconKey: String = "other",
 ) {
     val isActive: Boolean get() = endDate == null
 }

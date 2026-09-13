@@ -1,0 +1,23 @@
+{
+  "unit_tests": {
+    "tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "artifacts": {
+    "app-release.apk": {
+      "bytes": 3053192,
+      "sha256": "b42ef877531f2df1cd803d5848440fa7ab4c5ec1a93854dbade408a2a7e04b92"
+    },
+    "app-release.aab": {
+      "bytes": 5460019,
+      "sha256": "ac7f7fafd737247f6e424acb1e018d173bcf1595c5fe82d6404af96340bd890a"
+    },
+    "app-releaseAudit.apk": {
+      "bytes": 3053220,
+      "sha256": "9f544f6d900a7b25f21c503c424b41b81f269c0cf1033b5cd4001e26dede375f"
+    }
+  },
+  "artwork_count": 12
+}

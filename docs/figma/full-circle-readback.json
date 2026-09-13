@@ -1,0 +1,37 @@
+[
+  {
+    "key": "motionFirst",
+    "sweepDegrees": -359.99999999999994,
+    "lastKeyframe": 3
+  },
+  {
+    "key": "motionOrdinary",
+    "sweepDegrees": -359.99999999999994,
+    "lastKeyframe": 3
+  },
+  {
+    "key": "motion3",
+    "sweepDegrees": -359.99999999999994,
+    "lastKeyframe": 3
+  },
+  {
+    "key": "motion7",
+    "sweepDegrees": -359.99999999999994,
+    "lastKeyframe": 3
+  },
+  {
+    "key": "motion30",
+    "sweepDegrees": -359.99999999999994,
+    "lastKeyframe": 3
+  },
+  {
+    "key": "feedbackFirst",
+    "sweepDegrees": -359.99999999999994,
+    "lastKeyframe": 3
+  },
+  {
+    "key": "feedbackOrdinary",
+    "sweepDegrees": -359.99999999999994,
+    "lastKeyframe": 3
+  }
+]

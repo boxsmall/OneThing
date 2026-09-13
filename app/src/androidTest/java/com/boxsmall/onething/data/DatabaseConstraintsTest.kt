@@ -65,6 +65,28 @@ class DatabaseConstraintsTest {
     }
 
     @Test
+    fun completionReceiptUsesPersistedDatesAndDuplicateHasNoFeedback() = runBlocking {
+        var day = today
+        val repository = GoalRepository(database, database.goalDao(), database.completionDao(), DateProvider { day })
+        repository.createGoal("每天走路")
+        assertEquals(true, repository.completeTodayWithFeedback()?.firstCompletion)
+        assertNull(repository.completeTodayWithFeedback())
+        day = today.plusDays(1)
+        assertEquals(2, repository.completeTodayWithFeedback()?.currentStreak)
+        day = today.plusDays(2)
+        val third = repository.completeTodayWithFeedback()
+        assertEquals(3, third?.currentStreak)
+        assertEquals("complete_streak_3", third?.assetName)
+        day = today.plusDays(4)
+        val restarted = repository.completeTodayWithFeedback()
+        assertEquals(1, restarted?.currentStreak)
+        assertEquals(false, restarted?.firstCompletion)
+        repository.endActiveGoal()
+        repository.createGoal("新目标")
+        assertEquals(true, repository.completeTodayWithFeedback()?.firstCompletion)
+    }
+
+    @Test
     fun replacingGoalOnSameDayEndsOldAndCanCompleteNew() = runBlocking {
         val repository = GoalRepository(
             database = database,

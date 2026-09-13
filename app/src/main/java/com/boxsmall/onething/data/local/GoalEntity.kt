@@ -18,6 +18,7 @@ data class GoalEntity(
     val startEpochDay: Long,
     val endEpochDay: Long? = null,
     val activeSlot: Int? = ACTIVE_SLOT,
+    val iconKey: String = "other",
 ) {
     init {
         require(name.isNotBlank()) { "Goal name cannot be blank" }

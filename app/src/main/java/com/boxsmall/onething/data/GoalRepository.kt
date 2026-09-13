@@ -8,7 +8,10 @@ import com.boxsmall.onething.data.local.GoalDao
 import com.boxsmall.onething.data.local.GoalEntity
 import com.boxsmall.onething.data.local.OneThingDatabase
 import com.boxsmall.onething.domain.GoalSnapshot
+import com.boxsmall.onething.domain.GoalIcon
 import com.boxsmall.onething.domain.GoalNamePolicy
+import com.boxsmall.onething.domain.CompletionFeedback
+import com.boxsmall.onething.domain.GoalStatsCalculator
 import java.time.LocalDate
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
@@ -42,20 +45,26 @@ class GoalRepository(
         }
     }
 
-    suspend fun createGoal(rawName: String): Long = database.withTransaction {
+    suspend fun createGoal(rawName: String, iconKey: String = "other"): Long = database.withTransaction {
         check(goalDao.getActive() == null) { "An active goal already exists" }
-        goalDao.insert(newGoal(rawName))
+        goalDao.insert(newGoal(rawName).copy(iconKey = GoalIcon.fromKey(iconKey).key))
     }
 
-    suspend fun completeToday(): Boolean = database.withTransaction {
-        val goal = goalDao.getActive() ?: return@withTransaction false
-        completionDao.insert(
+    suspend fun completeToday(): Boolean = completeTodayWithFeedback() != null
+
+    suspend fun completeTodayWithFeedback(): CompletionFeedback? = database.withTransaction {
+        val goal = goalDao.getActive() ?: return@withTransaction null
+        val today = dateProvider.today()
+        val inserted = completionDao.insert(
             CompletionEntity(
                 goalId = goal.id,
-                dateEpochDay = dateProvider.today().toEpochDay(),
+                dateEpochDay = today.toEpochDay(),
                 completedAtMillis = System.currentTimeMillis(),
             ),
         ) != -1L
+        if (!inserted) return@withTransaction null
+        val dates = completionDao.getDates(goal.id).mapTo(mutableSetOf(), LocalDate::ofEpochDay)
+        CompletionFeedback.from(GoalStatsCalculator.calculate(dates, today))
     }
 
     suspend fun endActiveGoal(): Boolean = database.withTransaction {
@@ -66,6 +75,10 @@ class GoalRepository(
     suspend fun renameActiveGoal(rawName: String): Boolean = database.withTransaction {
         val normalizedName = GoalNamePolicy.normalize(rawName)
         goalDao.renameActive(normalizedName) == 1
+    }
+
+    suspend fun updateActiveIcon(iconKey: String): Boolean = database.withTransaction {
+        goalDao.updateActiveIcon(GoalIcon.fromKey(iconKey).key) == 1
     }
 
     suspend fun replaceActiveGoal(rawName: String, completeNewGoalToday: Boolean = false): Long =
@@ -98,5 +111,6 @@ class GoalRepository(
         startDate = LocalDate.ofEpochDay(startEpochDay),
         endDate = endEpochDay?.let(LocalDate::ofEpochDay),
         completionDates = dates.mapTo(mutableSetOf(), LocalDate::ofEpochDay),
+        iconKey = GoalIcon.fromKey(iconKey).key,
     )
 }

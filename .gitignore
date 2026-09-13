@@ -1,5 +1,6 @@
 # Gradle / Android Studio
 .gradle/
+.kotlin/
 .idea/
 build/
 **/build/
@@ -12,6 +13,7 @@ captures/
 *.jks
 *.keystore
 keystore.properties
+备份以及密钥/
 
 # OS / editor files
 .DS_Store

@@ -51,8 +51,8 @@ android {
         applicationId = "com.boxsmall.onething"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 4
+        versionName = "1.2.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
@@ -75,9 +75,10 @@ android {
 
     buildTypes {
         debug {
-            applicationIdSuffix = ".debug"
+            val isolatedAudit = providers.gradleProperty("onethingAudit").orNull == "true"
+            applicationIdSuffix = if (isolatedAudit) ".audit" else ".debug"
             versionNameSuffix = "-debug"
-            resValue("string", "app_name", "一件 Debug")
+            resValue("string", "app_name", if (isolatedAudit) "一件 验收" else "一件 Debug")
         }
         release {
             if (hasCompleteReleaseSigning) {
@@ -89,6 +90,12 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
+        }
+        create("releaseAudit") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".releaseaudit"
+            resValue("string", "app_name", "一件 发布验收")
+            matchingFallbacks += listOf("release")
         }
     }
 
@@ -124,10 +131,17 @@ room {
     schemaDirectory("$projectDir/schemas")
 }
 
+// Host tests are pure JVM tests. Do not inherit a Windows PATH containing embedded
+// quotes as java.library.path: it can split the test worker's Java command line.
+tasks.withType<Test>().configureEach {
+    systemProperty("java.library.path", layout.projectDirectory.dir("src/test/jniLibs").asFile.absolutePath)
+}
+
 dependencies {
     val composeBom = platform(libs.androidx.compose.bom)
 
     implementation(libs.androidx.core.ktx)
+    implementation(libs.lottie.compose)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.runtime.compose)

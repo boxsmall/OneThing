@@ -47,7 +47,7 @@ class AdaptiveLayoutTest {
                             initialReminderEnabled = true,
                             initialReminderHour = 20,
                             initialReminderMinute = 0,
-                            onCreate = { _, _, _, _ -> },
+                            onCreate = { _, _, _, _, _ -> },
                             onHistory = {},
                         )
                     }
@@ -210,9 +210,9 @@ class AdaptiveLayoutTest {
             }
         }
 
-        composeRule.onNodeWithText("太棒了！").assertIsDisplayed()
-        composeRule.onNodeWithText("连续第 8 天").assertIsDisplayed()
-        composeRule.onNodeWithText("明天继续。").assertIsDisplayed()
+        composeRule.onNodeWithText("今天完成", useUnmergedTree = true).assertIsDisplayed()
+        composeRule.onNodeWithText("连续第 8 天", useUnmergedTree = true).assertIsDisplayed()
+        composeRule.onNodeWithText("明天继续。", useUnmergedTree = true).performScrollTo().assertIsDisplayed()
     }
 
     @Composable

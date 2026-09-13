@@ -15,9 +15,8 @@ import com.boxsmall.onething.data.settings.AppSettings
 import com.boxsmall.onething.domain.GoalSnapshot
 import kotlinx.coroutines.flow.first
 
-class AppContainer(context: Context) {
+class AppContainer(context: Context, val dateProvider: DateProvider = SystemDateProvider()) {
     private val database = OneThingDatabase.create(context)
-    val dateProvider: DateProvider = SystemDateProvider()
     val analyticsTracker: AnalyticsTracker = NoOpAnalyticsTracker
     val settingsStore = SettingsStore(context.applicationContext)
     val reminderScheduler = ReminderScheduler(context.applicationContext)

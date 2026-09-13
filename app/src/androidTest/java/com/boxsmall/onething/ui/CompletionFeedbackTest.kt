@@ -81,7 +81,7 @@ class CompletionFeedbackTest {
         }
 
         composeRule.onNodeWithText("连续第 4 天").assertIsDisplayed()
-        composeRule.waitUntil(timeoutMillis = 2_500) { dismissCount == 1 }
+        composeRule.waitUntil(timeoutMillis = 4_000) { dismissCount == 1 }
         composeRule.runOnIdle { assertEquals(1, dismissCount) }
     }
 }

@@ -1,0 +1,4231 @@
+{
+  "pageId": "5:4",
+  "pageName": "03 组件与交付说明",
+  "children": [
+    {
+      "id": "5:26",
+      "name": "基础组件 · 与 App 共用",
+      "type": "FRAME",
+      "visible": true,
+      "locked": false,
+      "x": 0,
+      "y": 0,
+      "width": 900,
+      "height": 1224,
+      "parentId": "5:4",
+      "rotation": 0,
+      "opacity": 1,
+      "cornerRadius": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.9921568632125854,
+            "g": 0.9843137264251709,
+            "b": 0.9686274528503418
+          },
+          "boundVariables": {
+            "color": "VariableID:5:6"
+          }
+        }
+      ],
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 32,
+        "paddingRight": 32,
+        "paddingBottom": 32,
+        "paddingLeft": 32,
+        "itemSpacing": 24,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      },
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "clipsContent": true,
+      "boundVariables": {
+        "fills": [
+          "VariableID:5:6"
+        ]
+      },
+      "children": [
+        {
+          "id": "5:27",
+          "name": "一件 / 设计基础",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 32,
+          "width": 206,
+          "height": 38,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.0784313753247261,
+                "g": 0.0784313753247261,
+                "b": 0.0784313753247261
+              },
+              "boundVariables": {
+                "color": "VariableID:5:7"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "styleIds": {
+            "text": "S:0416bd059bf4c2f070e2612b68f6da52274b09d7,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:7"
+            ]
+          },
+          "characters": "一件 / 设计基础",
+          "fontSize": 30,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 38,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "5:28",
+          "name": "一次，只坚持一件事。暖白底色，绿色表示完成，黄色表示今天还可以行动。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 94,
+          "width": 836,
+          "height": 22,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "一次，只坚持一件事。暖白底色，绿色表示完成，黄色表示今天还可以行动。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "5:29",
+          "name": "按钮/Primary",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 140,
+          "width": 342,
+          "height": 52,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 16,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.3490196168422699,
+                "g": 0.6784313917160034,
+                "b": 0.3686274588108063
+              },
+              "boundVariables": {
+                "color": "VariableID:5:9"
+              }
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "itemSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": false,
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:9"
+            ]
+          },
+          "children": [
+            {
+              "id": "5:30",
+              "name": "开始坚持",
+              "type": "TEXT",
+              "visible": true,
+              "locked": false,
+              "x": 139,
+              "y": 15,
+              "width": 64,
+              "height": 22,
+              "parentId": "5:29",
+              "rotation": 0,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:16"
+                  }
+                }
+              ],
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "styleIds": {
+                "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:16"
+                ]
+              },
+              "characters": "开始坚持",
+              "fontSize": 16,
+              "fontName": {
+                "family": "Noto Sans SC",
+                "style": "Bold",
+                "variationSettings": {
+                  "wght": 700
+                }
+              },
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "lineHeight": {
+                "value": 22,
+                "unit": "PIXELS"
+              },
+              "letterSpacing": {
+                "value": 0,
+                "unit": "PERCENT"
+              },
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "textAutoResize": "WIDTH_AND_HEIGHT",
+              "textTruncation": "DISABLED",
+              "maxLines": null,
+              "paragraphSpacing": 0,
+              "paragraphIndent": 0,
+              "textWrapStyle": "AUTO"
+            }
+          ]
+        },
+        {
+          "id": "5:31",
+          "name": "按钮/Pending",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 216,
+          "width": 342,
+          "height": 52,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 16,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.9607843160629272,
+                "g": 0.7215686440467834,
+                "b": 0.21960784494876862
+              },
+              "boundVariables": {
+                "color": "VariableID:5:11"
+              }
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "itemSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": false,
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:11"
+            ]
+          },
+          "children": [
+            {
+              "id": "5:32",
+              "name": "开始坚持",
+              "type": "TEXT",
+              "visible": true,
+              "locked": false,
+              "x": 139,
+              "y": 15,
+              "width": 64,
+              "height": 22,
+              "parentId": "5:31",
+              "rotation": 0,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.0784313753247261,
+                    "g": 0.0784313753247261,
+                    "b": 0.0784313753247261
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:7"
+                  }
+                }
+              ],
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "styleIds": {
+                "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:7"
+                ]
+              },
+              "characters": "开始坚持",
+              "fontSize": 16,
+              "fontName": {
+                "family": "Noto Sans SC",
+                "style": "Bold",
+                "variationSettings": {
+                  "wght": 700
+                }
+              },
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "lineHeight": {
+                "value": 22,
+                "unit": "PIXELS"
+              },
+              "letterSpacing": {
+                "value": 0,
+                "unit": "PERCENT"
+              },
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "textAutoResize": "WIDTH_AND_HEIGHT",
+              "textTruncation": "DISABLED",
+              "maxLines": null,
+              "paragraphSpacing": 0,
+              "paragraphIndent": 0,
+              "textWrapStyle": "AUTO"
+            }
+          ]
+        },
+        {
+          "id": "5:33",
+          "name": "按钮/Danger",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 292,
+          "width": 342,
+          "height": 52,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 16,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.8784313797950745,
+                "g": 0.32156863808631897,
+                "b": 0.32156863808631897
+              },
+              "boundVariables": {
+                "color": "VariableID:5:14"
+              }
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "itemSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": false,
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:14"
+            ]
+          },
+          "children": [
+            {
+              "id": "5:34",
+              "name": "开始坚持",
+              "type": "TEXT",
+              "visible": true,
+              "locked": false,
+              "x": 139,
+              "y": 15,
+              "width": 64,
+              "height": 22,
+              "parentId": "5:33",
+              "rotation": 0,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:16"
+                  }
+                }
+              ],
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "styleIds": {
+                "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:16"
+                ]
+              },
+              "characters": "开始坚持",
+              "fontSize": 16,
+              "fontName": {
+                "family": "Noto Sans SC",
+                "style": "Bold",
+                "variationSettings": {
+                  "wght": 700
+                }
+              },
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "lineHeight": {
+                "value": 22,
+                "unit": "PIXELS"
+              },
+              "letterSpacing": {
+                "value": 0,
+                "unit": "PERCENT"
+              },
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "textAutoResize": "WIDTH_AND_HEIGHT",
+              "textTruncation": "DISABLED",
+              "maxLines": null,
+              "paragraphSpacing": 0,
+              "paragraphIndent": 0,
+              "textWrapStyle": "AUTO"
+            }
+          ]
+        },
+        {
+          "id": "5:35",
+          "name": "按钮/Neutral",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 368,
+          "width": 342,
+          "height": 52,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 16,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.9137254953384399,
+                "g": 0.8941176533699036,
+                "b": 0.8588235378265381
+              },
+              "boundVariables": {
+                "color": "VariableID:5:15"
+              }
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "itemSpacing": 0,
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": false,
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:15"
+            ]
+          },
+          "children": [
+            {
+              "id": "5:36",
+              "name": "开始坚持",
+              "type": "TEXT",
+              "visible": true,
+              "locked": false,
+              "x": 139,
+              "y": 15,
+              "width": 64,
+              "height": 22,
+              "parentId": "5:35",
+              "rotation": 0,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.0784313753247261,
+                    "g": 0.0784313753247261,
+                    "b": 0.0784313753247261
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:7"
+                  }
+                }
+              ],
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "styleIds": {
+                "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:7"
+                ]
+              },
+              "characters": "开始坚持",
+              "fontSize": 16,
+              "fontName": {
+                "family": "Noto Sans SC",
+                "style": "Bold",
+                "variationSettings": {
+                  "wght": 700
+                }
+              },
+              "textAlignHorizontal": "LEFT",
+              "textAlignVertical": "TOP",
+              "lineHeight": {
+                "value": 22,
+                "unit": "PIXELS"
+              },
+              "letterSpacing": {
+                "value": 0,
+                "unit": "PERCENT"
+              },
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "textAutoResize": "WIDTH_AND_HEIGHT",
+              "textTruncation": "DISABLED",
+              "maxLines": null,
+              "paragraphSpacing": 0,
+              "paragraphIndent": 0,
+              "textWrapStyle": "AUTO"
+            }
+          ]
+        },
+        {
+          "id": "5:40",
+          "name": "标识/LogoGreen",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 444,
+          "width": 108,
+          "height": 108,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "5:38",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 34,
+              "y": 15.685985565185547,
+              "width": 37,
+              "height": 74.31401824951172,
+              "parentId": "5:40",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.0784313753247261,
+                    "g": 0.0784313753247261,
+                    "b": 0.0784313753247261
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:7"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:7"
+                ]
+              }
+            },
+            {
+              "id": "5:39",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 74.5,
+              "y": 70.5,
+              "width": 15,
+              "height": 15,
+              "parentId": "5:40",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.3490196168422699,
+                    "g": 0.6784313917160034,
+                    "b": 0.3686274588108063
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:9"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:9"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "5:44",
+          "name": "标识/LogoYellow",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 576,
+          "width": 108,
+          "height": 108,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "5:42",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 34,
+              "y": 15.685985565185547,
+              "width": 37,
+              "height": 74.31401824951172,
+              "parentId": "5:44",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.0784313753247261,
+                    "g": 0.0784313753247261,
+                    "b": 0.0784313753247261
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:7"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:7"
+                ]
+              }
+            },
+            {
+              "id": "5:43",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 74.5,
+              "y": 70.5,
+              "width": 15,
+              "height": 15,
+              "parentId": "5:44",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.9803921580314636,
+                    "g": 0.7490196228027344,
+                    "b": 0.2705882489681244
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:12"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:12"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "5:49",
+          "name": "标识/LogoSuccess",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 708,
+          "width": 108,
+          "height": 108,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "5:46",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 34,
+              "y": 15.685985565185547,
+              "width": 37,
+              "height": 74.31401824951172,
+              "parentId": "5:49",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.0784313753247261,
+                    "g": 0.0784313753247261,
+                    "b": 0.0784313753247261
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:7"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:7"
+                ]
+              }
+            },
+            {
+              "id": "5:47",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 74.5,
+              "y": 70.5,
+              "width": 15,
+              "height": 15,
+              "parentId": "5:49",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.3490196168422699,
+                    "g": 0.6784313917160034,
+                    "b": 0.3686274588108063
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:9"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:9"
+                ]
+              }
+            },
+            {
+              "id": "5:48",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 78.80000305175781,
+              "y": 75.5,
+              "width": 6.899993896484375,
+              "height": 4.8000030517578125,
+              "parentId": "5:49",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:16"
+                  }
+                }
+              ],
+              "strokeWeight": 1.2000000476837158,
+              "strokeAlign": "CENTER",
+              "strokeCap": "ROUND",
+              "strokeJoin": "ROUND",
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "strokes": [
+                  "VariableID:5:16"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "5:52",
+          "name": "图标/Back",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 840,
+          "width": 44,
+          "height": 44,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "5:51",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 14,
+              "y": 14,
+              "width": 10,
+              "height": 20,
+              "parentId": "5:52",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.0784313753247261,
+                    "g": 0.0784313753247261,
+                    "b": 0.0784313753247261
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:7"
+                  }
+                }
+              ],
+              "strokeWeight": 3,
+              "strokeAlign": "CENTER",
+              "strokeCap": "ROUND",
+              "strokeJoin": "ROUND",
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "strokes": [
+                  "VariableID:5:7"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "5:55",
+          "name": "图标/Check",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 908,
+          "width": 96,
+          "height": 96,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "5:54",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 17,
+              "y": 24,
+              "width": 60,
+              "height": 41,
+              "parentId": "5:55",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.3490196168422699,
+                    "g": 0.6784313917160034,
+                    "b": 0.3686274588108063
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:9"
+                  }
+                }
+              ],
+              "strokeWeight": 7,
+              "strokeAlign": "CENTER",
+              "strokeCap": "SQUARE",
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "strokes": [
+                  "VariableID:5:9"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "5:59",
+          "name": "图标/SwitchOn",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 1028,
+          "width": 48,
+          "height": 28,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "5:57",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 0,
+              "y": 0,
+              "width": 48,
+              "height": 28,
+              "parentId": "5:59",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.3490196168422699,
+                    "g": 0.6784313917160034,
+                    "b": 0.3686274588108063
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:9"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:9"
+                ]
+              }
+            },
+            {
+              "id": "5:58",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 24,
+              "y": 4,
+              "width": 20,
+              "height": 20,
+              "parentId": "5:59",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:16"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:16"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "5:63",
+          "name": "图标/SwitchOff",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 1080,
+          "width": 48,
+          "height": 28,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "5:61",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 0,
+              "y": 0,
+              "width": 48,
+              "height": 28,
+              "parentId": "5:63",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.9137254953384399,
+                    "g": 0.8941176533699036,
+                    "b": 0.8588235378265381
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:15"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:15"
+                ]
+              }
+            },
+            {
+              "id": "5:62",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 4,
+              "y": 4,
+              "width": 20,
+              "height": 20,
+              "parentId": "5:63",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:5:16"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "fills": [
+                  "VariableID:5:16"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "5:64",
+          "name": "组件可复用，按钮文字为组件属性。页面主体使用自动布局，颜色绑定变量，中文字体 Noto Sans SC。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 1132,
+          "width": 836,
+          "height": 22,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "组件可复用，按钮文字为组件属性。页面主体使用自动布局，颜色绑定变量，中文字体 Noto Sans SC。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:2750",
+          "name": "状态/系统图标",
+          "type": "COMPONENT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 1178,
+          "width": 64,
+          "height": 14,
+          "parentId": "5:26",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "9:2740",
+              "name": "Group",
+              "type": "GROUP",
+              "visible": true,
+              "locked": false,
+              "x": 1,
+              "y": 3,
+              "width": 62,
+              "height": 10,
+              "parentId": "9:2750",
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "9:2741",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 1,
+                  "y": 9,
+                  "width": 3,
+                  "height": 4,
+                  "parentId": "9:2740",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                },
+                {
+                  "id": "9:2742",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 5,
+                  "y": 6,
+                  "width": 3,
+                  "height": 7,
+                  "parentId": "9:2740",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                },
+                {
+                  "id": "9:2743",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 9,
+                  "y": 3,
+                  "width": 3,
+                  "height": 10,
+                  "parentId": "9:2740",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                },
+                {
+                  "id": "9:2744",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25.700000762939453,
+                  "y": 9.699999809265137,
+                  "width": 2.5999984741210938,
+                  "height": 2.6000003814697266,
+                  "parentId": "9:2740",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                },
+                {
+                  "id": "9:2745",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 42,
+                  "y": 4,
+                  "width": 15,
+                  "height": 6,
+                  "parentId": "9:2740",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                },
+                {
+                  "id": "9:2746",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 61,
+                  "y": 5,
+                  "width": 2,
+                  "height": 4,
+                  "parentId": "9:2740",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "9:2747",
+              "name": "Group",
+              "type": "GROUP",
+              "visible": true,
+              "locked": false,
+              "x": 19,
+              "y": 1,
+              "width": 41,
+              "height": 11,
+              "parentId": "9:2750",
+              "rotation": 0,
+              "opacity": 1,
+              "children": [
+                {
+                  "id": "9:2748",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 19,
+                  "y": 1,
+                  "width": 16,
+                  "height": 6,
+                  "parentId": "9:2747",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "strokeWeight": 1.399999976158142,
+                  "strokeAlign": "CENTER",
+                  "strokeCap": "ROUND",
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "strokes": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                },
+                {
+                  "id": "9:2749",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "visible": true,
+                  "locked": false,
+                  "x": 40,
+                  "y": 2,
+                  "width": 20,
+                  "height": 10,
+                  "parentId": "9:2747",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "strokeWeight": 1.399999976158142,
+                  "strokeAlign": "CENTER",
+                  "strokeCap": "ROUND",
+                  "constraints": {
+                    "horizontal": "SCALE",
+                    "vertical": "SCALE"
+                  },
+                  "boundVariables": {
+                    "strokes": [
+                      "VariableID:5:7"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9:3141",
+      "name": "交付说明 · 2026-09-13",
+      "type": "FRAME",
+      "visible": true,
+      "locked": false,
+      "x": 1000,
+      "y": 0,
+      "width": 1040,
+      "height": 926,
+      "parentId": "5:4",
+      "rotation": 0,
+      "opacity": 1,
+      "cornerRadius": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.9921568632125854,
+            "g": 0.9843137264251709,
+            "b": 0.9686274528503418
+          },
+          "boundVariables": {
+            "color": "VariableID:5:6"
+          }
+        }
+      ],
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 40,
+        "paddingRight": 40,
+        "paddingBottom": 40,
+        "paddingLeft": 40,
+        "itemSpacing": 24,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      },
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "clipsContent": true,
+      "boundVariables": {
+        "fills": [
+          "VariableID:5:6"
+        ]
+      },
+      "children": [
+        {
+          "id": "9:3142",
+          "name": "一件 · V1 设计交付",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 40,
+          "width": 267,
+          "height": 38,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.0784313753247261,
+                "g": 0.0784313753247261,
+                "b": 0.0784313753247261
+              },
+              "boundVariables": {
+                "color": "VariableID:5:7"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "styleIds": {
+            "text": "S:0416bd059bf4c2f070e2612b68f6da52274b09d7,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:7"
+            ]
+          },
+          "characters": "一件 · V1 设计交付",
+          "fontSize": 30,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 38,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3143",
+          "name": "根据已确认的产品范围与完成动效重建。主要画面为 390 × 844，中文文字可编辑，按钮和图标为组件，颜色绑定本地变量。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 102,
+          "width": 960,
+          "height": 22,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "根据已确认的产品范围与完成动效重建。主要画面为 390 × 844，中文文字可编辑，按钮和图标为组件，颜色绑定本地变量。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3144",
+          "name": "从这里预览",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 148,
+          "width": 120,
+          "height": 32,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.0784313753247261,
+                "g": 0.0784313753247261,
+                "b": 0.0784313753247261
+              },
+              "boundVariables": {
+                "color": "VariableID:5:7"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "styleIds": {
+            "text": "S:e361a1301457f72e9802f0de7a0d7ad7777ad279,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:7"
+            ]
+          },
+          "characters": "从这里预览",
+          "fontSize": 24,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 32,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3145",
+          "name": "01 主流程：选中“01 欢迎”，点击右上角播放。 欢迎 → 创建目标 → 新目标首页 → 首次完成 → 已完成。 设置、记录、结束目标及历史入口已连接；返回控件按来路返回。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 204,
+          "width": 960,
+          "height": 66,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "01 主流程：选中“01 欢迎”，点击右上角播放。\n欢迎 → 创建目标 → 新目标首页 → 首次完成 → 已完成。\n设置、记录、结束目标及历史入口已连接；返回控件按来路返回。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3146",
+          "name": "完成反馈 · 3 秒",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 294,
+          "width": 175,
+          "height": 32,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.0784313753247261,
+                "g": 0.0784313753247261,
+                "b": 0.0784313753247261
+              },
+              "boundVariables": {
+                "color": "VariableID:5:7"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "styleIds": {
+            "text": "S:e361a1301457f72e9802f0de7a0d7ad7777ad279,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:7"
+            ]
+          },
+          "characters": "完成反馈 · 3 秒",
+          "fontSize": 24,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 32,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3147",
+          "name": "02 完成反馈与动效：首次、普通、3 天、7 天、30 天五种版本，均带真实 Motion 时间轴；可播放或拖动时间轴查看。主流程另有对应动效画面，避免跨页跳转失效。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 350,
+          "width": 960,
+          "height": 44,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "02 完成反馈与动效：首次、普通、3 天、7 天、30 天五种版本，均带真实 Motion 时间轴；可播放或拖动时间轴查看。主流程另有对应动效画面，避免跨页跳转失效。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3148",
+          "name": "120–300 ms 标识进入 300–600 ms 黄点点亮 600–1800 ms 完整一圈后归位 1800–2100 ms 变绿与文案出现 2100–2800 ms 完成结果停留 2800–3000 ms 淡出 品牌启动：1200 ms，冷启动一次，可点击跳过",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 418,
+          "width": 960,
+          "height": 154,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "120–300 ms 标识进入\n300–600 ms 黄点点亮\n600–1800 ms 完整一圈后归位\n1800–2100 ms 变绿与文案出现\n2100–2800 ms 完成结果停留\n2800–3000 ms 淡出\n品牌启动：1200 ms，冷启动一次，可点击跳过",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3149",
+          "name": "原型与 App 的边界",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 596,
+          "width": 202,
+          "height": 32,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.0784313753247261,
+                "g": 0.0784313753247261,
+                "b": 0.0784313753247261
+              },
+              "boundVariables": {
+                "color": "VariableID:5:7"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "styleIds": {
+            "text": "S:e361a1301457f72e9802f0de7a0d7ad7777ad279,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:7"
+            ]
+          },
+          "characters": "原型与 App 的边界",
+          "fontSize": 24,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 32,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3150",
+          "name": "原型用于预览页面与交互方向，输入、统计和系统通知采用示例状态。真实日期计算、数据库持久化、系统授权、关闭动画和后台恢复由 Android 应用实现；不把原型连接等同于真机测试。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 652,
+          "width": 960,
+          "height": 44,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "原型用于预览页面与交互方向，输入、统计和系统通知采用示例状态。真实日期计算、数据库持久化、系统授权、关闭动画和后台恢复由 Android 应用实现；不把原型连接等同于真机测试。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3151",
+          "name": "本地交付",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 720,
+          "width": 96,
+          "height": 32,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.0784313753247261,
+                "g": 0.0784313753247261,
+                "b": 0.0784313753247261
+              },
+              "boundVariables": {
+                "color": "VariableID:5:7"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "styleIds": {
+            "text": "S:e361a1301457f72e9802f0de7a0d7ad7777ad279,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:7"
+            ]
+          },
+          "characters": "本地交付",
+          "fontSize": 24,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 32,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "9:3152",
+          "name": "项目：E:/01OneThing 动效：app/src/main/res/raw/complete_*.json 完整动效预览：docs/motion/preview.html Figma 重建记录与导出：docs/figma/ 全部保留 A1 原始曲线，未加入 14 天奖励、多目标、账号或云同步。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 40,
+          "y": 776,
+          "width": 960,
+          "height": 110,
+          "parentId": "9:3141",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "项目：E:/01OneThing\n动效：app/src/main/res/raw/complete_*.json\n完整动效预览：docs/motion/preview.html\nFigma 重建记录与导出：docs/figma/\n全部保留 A1 原始曲线，未加入 14 天奖励、多目标、账号或云同步。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        }
+      ]
+    },
+    {
+      "id": "53:14802",
+      "name": "八种卡通目标图标",
+      "type": "FRAME",
+      "visible": true,
+      "locked": false,
+      "x": 1000,
+      "y": 0,
+      "width": 720,
+      "height": 524,
+      "parentId": "5:4",
+      "rotation": 0,
+      "opacity": 1,
+      "cornerRadius": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.9921568632125854,
+            "g": 0.9843137264251709,
+            "b": 0.9686274528503418
+          },
+          "boundVariables": {
+            "color": "VariableID:5:6"
+          }
+        }
+      ],
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 32,
+        "paddingRight": 32,
+        "paddingBottom": 32,
+        "paddingLeft": 32,
+        "itemSpacing": 24,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      },
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "clipsContent": true,
+      "boundVariables": {
+        "fills": [
+          "VariableID:5:6"
+        ]
+      },
+      "children": [
+        {
+          "id": "53:14803",
+          "name": "目标图标",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 32,
+          "width": 120,
+          "height": 38,
+          "parentId": "53:14802",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.0784313753247261,
+                "g": 0.0784313753247261,
+                "b": 0.0784313753247261
+              },
+              "boundVariables": {
+                "color": "VariableID:5:7"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "HUG",
+          "layoutSizingVertical": "HUG",
+          "styleIds": {
+            "text": "S:0416bd059bf4c2f070e2612b68f6da52274b09d7,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:7"
+            ]
+          },
+          "characters": "目标图标",
+          "fontSize": 30,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 38,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "WIDTH_AND_HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "53:14804",
+          "name": "创建时选择，设置中更换。图标随目标保存，历史保留原选择。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 94,
+          "width": 656,
+          "height": 22,
+          "parentId": "53:14802",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "创建时选择，设置中更换。图标随目标保存，历史保留原选择。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        },
+        {
+          "id": "53:14805",
+          "name": "图标组",
+          "type": "FRAME",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 140,
+          "width": 656,
+          "height": 130,
+          "parentId": "53:14802",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [],
+          "layout": {
+            "mode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "itemSpacing": 24,
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "53:14806",
+              "name": "走路",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 0,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14805",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14808",
+                  "name": "目标图标/走路",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14806",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14807",
+                      "name": "目标图标/走路",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14808",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14809",
+                  "name": "走路",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14806",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "走路",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            },
+            {
+              "id": "53:14810",
+              "name": "阅读",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 170,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14805",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14812",
+                  "name": "目标图标/阅读",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14810",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14811",
+                      "name": "目标图标/阅读",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14812",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14813",
+                  "name": "阅读",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14810",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "阅读",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            },
+            {
+              "id": "53:14814",
+              "name": "睡眠",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 340,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14805",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14816",
+                  "name": "目标图标/睡眠",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14814",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14815",
+                      "name": "目标图标/睡眠",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14816",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14817",
+                  "name": "睡眠",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14814",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "睡眠",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            },
+            {
+              "id": "53:14818",
+              "name": "喝水",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 510,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14805",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14820",
+                  "name": "目标图标/喝水",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14818",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14819",
+                      "name": "目标图标/喝水",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14820",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14821",
+                  "name": "喝水",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14818",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "喝水",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "53:14822",
+          "name": "图标组",
+          "type": "FRAME",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 294,
+          "width": 656,
+          "height": 130,
+          "parentId": "53:14802",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [],
+          "layout": {
+            "mode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "itemSpacing": 24,
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "53:14823",
+              "name": "拉伸",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 0,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14822",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14825",
+                  "name": "目标图标/拉伸",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14823",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14824",
+                      "name": "目标图标/拉伸",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14825",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14826",
+                  "name": "拉伸",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14823",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "拉伸",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            },
+            {
+              "id": "53:14827",
+              "name": "学习",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 170,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14822",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14829",
+                  "name": "目标图标/学习",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14827",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14828",
+                      "name": "目标图标/学习",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14829",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14830",
+                  "name": "学习",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14827",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "学习",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            },
+            {
+              "id": "53:14831",
+              "name": "吃药",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 340,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14822",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14833",
+                  "name": "目标图标/吃药",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14831",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14832",
+                      "name": "目标图标/吃药",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14833",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14834",
+                  "name": "吃药",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14831",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "吃药",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            },
+            {
+              "id": "53:14835",
+              "name": "其他",
+              "type": "FRAME",
+              "visible": true,
+              "locked": false,
+              "x": 510,
+              "y": 0,
+              "width": 146,
+              "height": 130,
+              "parentId": "53:14822",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 12,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "HUG",
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "53:14837",
+                  "name": "目标图标/其他",
+                  "type": "COMPONENT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 25,
+                  "y": 0,
+                  "width": 96,
+                  "height": 96,
+                  "parentId": "53:14835",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "cornerRadius": 0,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": false,
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "children": [
+                    {
+                      "id": "53:14836",
+                      "name": "目标图标/其他",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "locked": false,
+                      "x": 0,
+                      "y": 0,
+                      "width": 96,
+                      "height": 96,
+                      "parentId": "53:14837",
+                      "rotation": 0,
+                      "opacity": 1,
+                      "cornerRadius": 18,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "53:14838",
+                  "name": "其他",
+                  "type": "TEXT",
+                  "visible": true,
+                  "locked": false,
+                  "x": 57,
+                  "y": 108,
+                  "width": 32,
+                  "height": 22,
+                  "parentId": "53:14835",
+                  "rotation": 0,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "color": {
+                        "r": 0.0784313753247261,
+                        "g": 0.0784313753247261,
+                        "b": 0.0784313753247261
+                      },
+                      "boundVariables": {
+                        "color": "VariableID:5:7"
+                      }
+                    }
+                  ],
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "styleIds": {
+                    "text": "S:b11ed2ccaf5c80d44edd9699b96c45bc996b5959,"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:5:7"
+                    ]
+                  },
+                  "characters": "其他",
+                  "fontSize": 16,
+                  "fontName": {
+                    "family": "Noto Sans SC",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wght": 700
+                    }
+                  },
+                  "textAlignHorizontal": "LEFT",
+                  "textAlignVertical": "TOP",
+                  "lineHeight": {
+                    "value": 22,
+                    "unit": "PIXELS"
+                  },
+                  "letterSpacing": {
+                    "value": 0,
+                    "unit": "PERCENT"
+                  },
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "textAutoResize": "WIDTH_AND_HEIGHT",
+                  "textTruncation": "DISABLED",
+                  "maxLines": null,
+                  "paragraphSpacing": 0,
+                  "paragraphIndent": 0,
+                  "textWrapStyle": "AUTO"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "53:15042",
+          "name": "彩色图案为原始 PNG，组件尺寸与布局可编辑。原型展示走路选项；八种选择、保存及更换均在 App 中实现。",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 32,
+          "y": 448,
+          "width": 656,
+          "height": 44,
+          "parentId": "53:14802",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.46666666865348816,
+                "g": 0.45098039507865906,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": "VariableID:5:8"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "styleIds": {
+            "text": "S:547b9ce47b9e0d54765d4d9dcb08d4c936460c05,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:5:8"
+            ]
+          },
+          "characters": "彩色图案为原始 PNG，组件尺寸与布局可编辑。原型展示走路选项；八种选择、保存及更换均在 App 中实现。",
+          "fontSize": 15,
+          "fontName": {
+            "family": "Noto Sans SC",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 22,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        }
+      ]
+    }
+  ]
+}

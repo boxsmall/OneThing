@@ -1,0 +1,144 @@
+[
+  {
+    "key": "startup",
+    "nodeId": "38:14523"
+  },
+  {
+    "key": "welcome",
+    "nodeId": "5:65",
+    "file": "welcome.png"
+  },
+  {
+    "key": "create",
+    "nodeId": "5:80",
+    "file": "create.png"
+  },
+  {
+    "key": "homeFirst",
+    "nodeId": "6:763",
+    "file": "homeFirst.png"
+  },
+  {
+    "key": "feedbackFirst",
+    "nodeId": "6:1495",
+    "file": "feedbackFirst.png"
+  },
+  {
+    "key": "doneFirst",
+    "nodeId": "6:1751",
+    "file": "doneFirst.png"
+  },
+  {
+    "key": "home",
+    "nodeId": "5:106",
+    "file": "home.png"
+  },
+  {
+    "key": "feedbackOrdinary",
+    "nodeId": "6:1623",
+    "file": "feedbackOrdinary.png"
+  },
+  {
+    "key": "done",
+    "nodeId": "5:149",
+    "file": "done.png"
+  },
+  {
+    "key": "record",
+    "nodeId": "5:234",
+    "file": "record.png"
+  },
+  {
+    "key": "interrupted",
+    "nodeId": "5:191",
+    "file": "interrupted.png"
+  },
+  {
+    "key": "settings",
+    "nodeId": "5:357",
+    "file": "settings.png"
+  },
+  {
+    "key": "end",
+    "nodeId": "5:389",
+    "file": "end.png"
+  },
+  {
+    "key": "result",
+    "nodeId": "5:410",
+    "file": "result.png"
+  },
+  {
+    "key": "historySettings",
+    "nodeId": "5:427",
+    "file": "historySettings.png"
+  },
+  {
+    "key": "about",
+    "nodeId": "6:806",
+    "file": "about.png"
+  },
+  {
+    "key": "time",
+    "nodeId": "6:829",
+    "file": "time.png"
+  },
+  {
+    "key": "rename",
+    "nodeId": "6:849",
+    "file": "rename.png"
+  },
+  {
+    "key": "createOff",
+    "nodeId": "6:869",
+    "file": "createOff.png"
+  },
+  {
+    "key": "invalid",
+    "nodeId": "6:895",
+    "file": "invalid.png"
+  },
+  {
+    "key": "settingsOff",
+    "nodeId": "5:578",
+    "file": "settingsOff.png"
+  },
+  {
+    "key": "denied",
+    "nodeId": "6:2003",
+    "file": "denied.png"
+  },
+  {
+    "key": "motionFirst",
+    "nodeId": "5:508",
+    "file": "motionFirst.png"
+  },
+  {
+    "key": "motionOrdinary",
+    "nodeId": "5:522",
+    "file": "motionOrdinary.png"
+  },
+  {
+    "key": "motion3",
+    "nodeId": "5:536",
+    "file": "motion3.png"
+  },
+  {
+    "key": "motion7",
+    "nodeId": "5:550",
+    "file": "motion7.png"
+  },
+  {
+    "key": "motion30",
+    "nodeId": "5:564",
+    "file": "motion30.png"
+  },
+  {
+    "key": "iconPickerCreate",
+    "nodeId": "53:14921"
+  },
+  {
+    "key": "iconPickerSettings",
+    "nodeId": "53:14979"
+  }
+]

@@ -9,6 +9,12 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 
 class OneThingApplication : Application() {
+    private var brandEntranceClaimed = false
+    fun claimBrandEntrance(): Boolean {
+        if (brandEntranceClaimed) return false
+        brandEntranceClaimed = true
+        return true
+    }
     val container: AppContainer by lazy { AppContainer(this) }
 
     private val applicationScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)

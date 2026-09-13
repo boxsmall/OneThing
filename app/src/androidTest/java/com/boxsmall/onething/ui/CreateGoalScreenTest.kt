@@ -5,6 +5,7 @@ import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import com.boxsmall.onething.ui.theme.OneThingTheme
 import org.junit.Assert.assertEquals
@@ -27,7 +28,7 @@ class CreateGoalScreenTest {
                     initialReminderEnabled = true,
                     initialReminderHour = 20,
                     initialReminderMinute = 0,
-                    onCreate = { name, enabled, hour, minute ->
+                    onCreate = { name, enabled, hour, minute, _ ->
                         submitted = SubmittedGoal(name, enabled, hour, minute)
                     },
                     onHistory = {},
@@ -39,7 +40,7 @@ class CreateGoalScreenTest {
         composeRule.onNodeWithTag("create-reminder-toggle").performClick()
         composeRule.onNodeWithText("20:00").assertDoesNotExist()
         composeRule.onNodeWithTag("create-name").performTextInput("Walk 20 minutes")
-        composeRule.onNodeWithTag("create-submit").performClick()
+        composeRule.onNodeWithTag("create-submit").performScrollTo().performClick()
 
         composeRule.runOnIdle {
             val result = requireNotNull(submitted)

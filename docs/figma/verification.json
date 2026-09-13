@@ -1,0 +1,1835 @@
+{
+  "pages": [
+    {
+      "name": "01 主流程",
+      "count": 26
+    },
+    {
+      "name": "02 完成反馈与动效",
+      "count": 10
+    },
+    {
+      "name": "03 组件与交付说明",
+      "count": 3
+    }
+  ],
+  "clipping": [],
+  "reactions": [
+    {
+      "nodeId": "5:77",
+      "name": "开始使用",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:80",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:92",
+      "name": "提醒我",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:869",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:97",
+      "name": "提醒时间",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:829",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:102",
+      "name": "开始坚持",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:763",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:104",
+      "name": "查看我的历史 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:481",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:113",
+      "name": "设置 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:145",
+      "name": "我完成了",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1623",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:147",
+      "name": "查看记录 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:234",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:156",
+      "name": "设置 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:189",
+      "name": "查看记录 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:234",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:198",
+      "name": "设置 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:230",
+      "name": "我完成了",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1623",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:232",
+      "name": "查看记录 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:234",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:240",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:355",
+      "name": "返回首页",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:363",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:366",
+      "name": "当前坚持",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:849",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:369",
+      "name": "提醒时间",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:829",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:372",
+      "name": "提醒通知",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:578",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:377",
+      "name": "我的历史",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:427",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:380",
+      "name": "结束这件事",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:389",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:383",
+      "name": "关于一件",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:806",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:387",
+      "name": "返回首页",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:395",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:405",
+      "name": "继续坚持",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:407",
+      "name": "结束这件事",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:410",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:423",
+      "name": "开始下一件事",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:80",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:425",
+      "name": "查看我的历史 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:454",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:433",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:452",
+      "name": "返回",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:460",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:479",
+      "name": "返回",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:487",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:506",
+      "name": "返回",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:584",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:587",
+      "name": "当前坚持",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:849",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:593",
+      "name": "提醒通知",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:598",
+      "name": "我的历史",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:427",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:601",
+      "name": "结束这件事",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:389",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:604",
+      "name": "关于一件",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:806",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:608",
+      "name": "返回首页",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:770",
+      "name": "设置 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:800",
+      "name": "我完成了",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1495",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:801",
+      "name": "查看记录 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:234",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:812",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:827",
+      "name": "返回设置",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:835",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:845",
+      "name": "确定",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:847",
+      "name": "取消",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:855",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:865",
+      "name": "保存",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:867",
+      "name": "取消",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:881",
+      "name": "提醒我",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:80",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:884",
+      "name": "提醒时间",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:80",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:889",
+      "name": "开始坚持",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:763",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:890",
+      "name": "查看我的历史 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:481",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:917",
+      "name": "开始坚持",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:80",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:919",
+      "name": "查看我的历史 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:481",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1495",
+      "name": "完成反馈 · 首次",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1751",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 3
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1751",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1623",
+      "name": "完成反馈 · 普通",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:149",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 3
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:149",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1758",
+      "name": "设置 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1790",
+      "name": "查看记录 ›",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:234",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:2009",
+      "name": "Back",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:578",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:2016",
+      "name": "继续使用",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:763",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:2018",
+      "name": "查看提醒设置",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:578",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:508",
+      "name": "首次完成",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1793",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 3
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1793",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:522",
+      "name": "普通完成",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1835",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 3
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1835",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:536",
+      "name": "连续 3 天",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1877",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 3
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1877",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:550",
+      "name": "连续 7 天",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1919",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 3
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1919",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "5:564",
+      "name": "连续 30 天",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1961",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 3
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "6:1961",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1832",
+      "name": "查看记录 ›",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:508",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1874",
+      "name": "查看记录 ›",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:522",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1916",
+      "name": "查看记录 ›",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:536",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:1958",
+      "name": "查看记录 ›",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:550",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "6:2000",
+      "name": "查看记录 ›",
+      "page": "motion",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:564",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "38:14523",
+      "name": "00 品牌启动",
+      "page": "main",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:65",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 1.2000000476837158
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:65",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14939",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:80",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14976",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:80",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14997",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:15034",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "5:357",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14839",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:14921",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14846",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:14921",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14853",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:14921",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14860",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:14979",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "53:14867",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:14979",
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "key": "motionFirst",
+      "nodeId": "5:508",
+      "timelines": [
+        {
+          "id": "5:508",
+          "duration": 3
+        }
+      ],
+      "particles": 2
+    },
+    {
+      "key": "motionOrdinary",
+      "nodeId": "5:522",
+      "timelines": [
+        {
+          "id": "5:522",
+          "duration": 3
+        }
+      ],
+      "particles": 2
+    },
+    {
+      "key": "motion3",
+      "nodeId": "5:536",
+      "timelines": [
+        {
+          "id": "5:536",
+          "duration": 3
+        }
+      ],
+      "particles": 3
+    },
+    {
+      "key": "motion7",
+      "nodeId": "5:550",
+      "timelines": [
+        {
+          "id": "5:550",
+          "duration": 3
+        }
+      ],
+      "particles": 4
+    },
+    {
+      "key": "motion30",
+      "nodeId": "5:564",
+      "timelines": [
+        {
+          "id": "5:564",
+          "duration": 3
+        }
+      ],
+      "particles": 5
+    },
+    {
+      "key": "feedbackFirst",
+      "nodeId": "6:1495",
+      "timelines": [
+        {
+          "id": "6:1495",
+          "duration": 3
+        }
+      ],
+      "particles": 2
+    },
+    {
+      "key": "feedbackOrdinary",
+      "nodeId": "6:1623",
+      "timelines": [
+        {
+          "id": "6:1623",
+          "duration": 3
+        }
+      ],
+      "particles": 2
+    }
+  ],
+  "boundsCheckScope": "FRAME 子节点边界；SVG GROUP 的变换不按布局容器计算",
+  "invalidDestinations": [],
+  "motionRevision": "完成 3 秒/整圈；启动 1.2 秒",
+  "startup": [
+    {
+      "id": "38:14523",
+      "duration": 1.2
+    }
+  ]
+}

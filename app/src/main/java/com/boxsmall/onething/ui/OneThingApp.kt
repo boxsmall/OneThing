@@ -256,6 +256,8 @@ fun OneThingApp(
                 )
                 page == AppPage.SETTINGS -> SettingsScreen(
                     currentGoalName = state.activeGoal?.name.orEmpty(),
+                    currentIconKey = state.activeGoal?.iconKey ?: "other",
+                    onIconChange = viewModel::updateGoalIcon,
                     reminderEnabled = state.settings?.reminderEnabled ?: true,
                     reminderHour = state.settings?.reminderHour ?: 20,
                     reminderMinute = state.settings?.reminderMinute ?: 0,
@@ -290,7 +292,8 @@ fun OneThingApp(
                     GoalStatsCalculator.calculate(goal.completionDates, state.currentDate).currentStreak
                 } ?: 1
                 CompletionOverlay(
-                    currentStreak = streak,
+                    currentStreak = state.completionFeedback?.currentStreak ?: streak,
+                    firstCompletion = state.completionFeedback?.firstCompletion == true,
                     onDismiss = viewModel::dismissCelebration,
                 )
             }
@@ -454,10 +457,11 @@ internal fun CreateGoalScreen(
     initialReminderEnabled: Boolean,
     initialReminderHour: Int,
     initialReminderMinute: Int,
-    onCreate: (String, Boolean, Int, Int) -> Unit,
+    onCreate: (String, Boolean, Int, Int, String) -> Unit,
     onHistory: () -> Unit,
 ) {
     var name by rememberSaveable { mutableStateOf("") }
+    var iconKey by rememberSaveable { mutableStateOf("other") }
     var reminderEnabled by rememberSaveable { mutableStateOf(initialReminderEnabled) }
     var reminderHour by rememberSaveable { mutableIntStateOf(initialReminderHour) }
     var reminderMinute by rememberSaveable { mutableIntStateOf(initialReminderMinute) }
@@ -510,6 +514,8 @@ internal fun CreateGoalScreen(
                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
                 shape = RoundedCornerShape(16.dp),
             )
+            Spacer(Modifier.height(18.dp))
+            GoalIconField(iconKey, !busy) { iconKey = it }
             Spacer(Modifier.height(18.dp))
             Row(
                 modifier = Modifier
@@ -580,7 +586,7 @@ internal fun CreateGoalScreen(
                 modifier = Modifier.testTag("create-submit"),
                 onClick = {
                     focusManager.clearFocus()
-                    onCreate(normalized, reminderEnabled, reminderHour, reminderMinute)
+                    onCreate(normalized, reminderEnabled, reminderHour, reminderMinute, iconKey)
                 },
             )
             if (hasHistory) {
@@ -651,30 +657,16 @@ internal fun HomeScreen(
                     color = Ink,
                     fontSize = 14.sp,
                 )
-                if (!completedToday && !interrupted) {
-                    Box(
-                        modifier = Modifier
-                            .size(48.dp)
-                            .clip(CircleShape)
-                            .clickable(role = Role.Button, onClick = onSettings)
-                            .semantics { contentDescription = "设置" },
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Text("⚙", color = Ink, fontSize = 27.sp)
-                    }
-                }
-            }
-
-            if (completedToday || interrupted) {
                 TextButton(
                     onClick = onSettings,
-                    modifier = Modifier.height(48.dp),
+                    modifier = Modifier.height(48.dp).semantics { contentDescription = "设置" },
                 ) { Text("设置 ›", color = Ink) }
             }
 
             when {
                 interrupted -> {
                     val durationDays = ChronoUnit.DAYS.between(goal.startDate, today).toInt() + 1
+                    GoalIconImage(goal.iconKey)
                     Spacer(Modifier.height(8.dp))
                     Text(
                         if (progress.gapDays == 1) "昨天没有完成" else "有几天没有继续了",
@@ -710,6 +702,8 @@ internal fun HomeScreen(
                 }
 
                 completedToday -> {
+                    GoalIconImage(goal.iconKey)
+                    Spacer(Modifier.height(12.dp))
                     Text("今天", fontWeight = FontWeight.Bold, fontSize = 20.sp)
                     Spacer(Modifier.height(26.dp))
                     Text(
@@ -762,15 +756,7 @@ internal fun HomeScreen(
                         style = MaterialTheme.typography.headlineLarge,
                     )
                     Spacer(Modifier.height(26.dp))
-                    Box(
-                        modifier = Modifier
-                            .size(64.dp)
-                            .clip(RoundedCornerShape(20.dp))
-                            .background(BrandLogoYellow.copy(alpha = .24f)),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Text("1.", color = Ink, fontSize = 24.sp, fontWeight = FontWeight.Bold)
-                    }
+                    GoalIconImage(goal.iconKey)
                     Spacer(Modifier.height(12.dp))
                     Text(
                         stats.currentStreak.toString(),
@@ -887,102 +873,6 @@ private fun RecordAction(onClick: () -> Unit) {
 }
 
 @Composable
-internal fun CompletionOverlay(currentStreak: Int, onDismiss: () -> Unit) {
-    var visible by remember { mutableStateOf(false) }
-    var dismissalRequested by remember { mutableStateOf(false) }
-    val hapticFeedback = LocalHapticFeedback.current
-    val scrimAlpha by animateFloatAsState(
-        targetValue = if (visible) 0.9f else 0f,
-        animationSpec = tween(durationMillis = 180),
-        label = "completionScrimAlpha",
-    )
-    val cardAlpha by animateFloatAsState(
-        targetValue = if (visible) 1f else 0f,
-        animationSpec = tween(durationMillis = 180),
-        label = "completionCardAlpha",
-    )
-    val cardScale by animateFloatAsState(
-        targetValue = if (visible) 1f else 0.94f,
-        animationSpec = tween(durationMillis = 240),
-        label = "completionCardScale",
-    )
-    val cardOffsetY by animateFloatAsState(
-        targetValue = if (visible) 0f else 24f,
-        animationSpec = tween(durationMillis = 240),
-        label = "completionCardOffsetY",
-    )
-
-    LaunchedEffect(Unit) {
-        visible = true
-        hapticFeedback.performHapticFeedback(HapticFeedbackType.Confirm)
-        delay(960)
-        dismissalRequested = true
-    }
-
-    LaunchedEffect(dismissalRequested) {
-        if (dismissalRequested) {
-            visible = false
-            delay(240)
-            onDismiss()
-        }
-    }
-
-    val requestDismiss = { dismissalRequested = true }
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .testTag("completion-overlay")
-            .semantics {
-                contentDescription = "完成反馈。今天完成，连续第 $currentStreak 天，明天继续。"
-            }
-            .background(Ink.copy(alpha = scrimAlpha))
-            .clickable(
-                enabled = visible && !dismissalRequested,
-                role = Role.Button,
-                onClick = requestDismiss,
-            ),
-        contentAlignment = Alignment.Center,
-    ) {
-        Column(
-            modifier = Modifier
-                .padding(horizontal = 24.dp)
-                .widthIn(max = 420.dp)
-                .fillMaxWidth()
-                .graphicsLayer {
-                    alpha = cardAlpha
-                    scaleX = cardScale
-                    scaleY = cardScale
-                    translationY = cardOffsetY
-                }
-                .clip(RoundedCornerShape(24.dp))
-                .background(Color.White)
-                .padding(horizontal = 24.dp, vertical = 30.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            Text(
-                "✓",
-                modifier = Modifier.semantics { contentDescription = "完成" },
-                color = BrandGreen,
-                fontSize = 58.sp,
-                fontWeight = FontWeight.Bold,
-                lineHeight = 64.sp,
-            )
-            Spacer(Modifier.height(22.dp))
-            Text("太棒了！", fontWeight = FontWeight.Bold, fontSize = 22.sp)
-            Spacer(Modifier.height(24.dp))
-            Text("今天完成", color = Ink, fontWeight = FontWeight.Bold)
-            Text(
-                "连续第 $currentStreak 天",
-                color = Ink,
-                fontWeight = FontWeight.Bold,
-                style = MaterialTheme.typography.bodyLarge,
-            )
-            Text("明天继续。", color = MutedInk, fontSize = 13.sp)
-        }
-    }
-}
-
-@Composable
 internal fun SettingsScreen(
     currentGoalName: String,
     reminderEnabled: Boolean,
@@ -997,6 +887,8 @@ internal fun SettingsScreen(
     onBack: () -> Unit,
     showReminderReliabilityGuidance: Boolean = false,
     onOpenSystemSettings: () -> Unit = {},
+    currentIconKey: String = "other",
+    onIconChange: (String) -> Unit = {},
 ) {
     var showRenameDialog by rememberSaveable { mutableStateOf(false) }
     var showTimeDialog by rememberSaveable { mutableStateOf(false) }
@@ -1012,6 +904,7 @@ internal fun SettingsScreen(
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             item { ScreenHeader("设置", onBack) }
+            item { GoalIconField(currentIconKey, !busy, onIconChange) }
             item { Spacer(Modifier.height(2.dp)) }
             item {
                 SettingsCard(
@@ -1330,6 +1223,12 @@ internal fun RecordScreen(goal: GoalSnapshot, today: LocalDate, onBack: () -> Un
         item { ScreenHeader("我的坚持", onBack) }
         item {
             Spacer(Modifier.height(26.dp))
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                GoalIconImage(goal.iconKey, 48.dp)
+                Spacer(Modifier.width(12.dp))
+                Text(goal.name, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+            }
+            Spacer(Modifier.height(22.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -1626,7 +1525,10 @@ private fun HistoryCard(goal: GoalSnapshot, today: LocalDate) {
             .border(1.dp, Hairline, RoundedCornerShape(18.dp))
             .padding(18.dp),
     ) {
-        Text(goal.name, style = MaterialTheme.typography.titleLarge)
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            GoalIconImage(goal.iconKey, 48.dp)
+            Text(goal.name, modifier = Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
+        }
         Spacer(Modifier.height(10.dp))
         Text(
             "${format.format(goal.startDate)} — ${goal.endDate?.let(format::format).orEmpty()}",
@@ -1809,8 +1711,8 @@ private fun PrimaryButton(
     val interactionSource = remember { MutableInteractionSource() }
     val pressed by interactionSource.collectIsPressedAsState()
     val buttonScale by animateFloatAsState(
-        targetValue = if (animatePress && pressed) 0.97f else 1f,
-        animationSpec = tween(durationMillis = 140),
+        targetValue = if (animatePress && pressed) 0.96f else 1f,
+        animationSpec = tween(durationMillis = 120),
         label = "primaryButtonScale",
     )
     Button(

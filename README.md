@@ -2,14 +2,21 @@
 
 「一件」是一款极简的单目标坚持工具：用户只设置一件每天要做的事，完成后轻点一次，产品负责记录、提醒，并展示坚持进度。
 
+当前发布候选版为 **1.2.0（4）**，数据库版本 3。查看[发布前检查报告](docs/release-1.2.0/发布前检查报告.md)和[发布说明](docs/release-1.2.0/发布说明.md)。本地正式 APK 位于 `build/delivery-1.2.0/OneThing-1.2.0.apk`；当前设备回归通过，其他机型与长期后台测试仍按报告列为未覆盖。
+
 ## 交互原型与 UI 设计
 
+- 2026-09-13 在用户新建可编辑文件中重建：[设计与动效预览](docs/figma/index.html) · [重建交付说明](docs/figma/重建交付说明.md)。包含三页设计、33 个界面与状态、五种真实完成动效。
 - [Figma：一件 完整交互原型 V1](https://www.figma.com/design/XEHhVWEe14BACPoGeKYD76/%E4%B8%80%E4%BB%B6_%E5%AE%8C%E6%95%B4%E4%BA%A4%E4%BA%92%E5%8E%9F%E5%9E%8B_V1?node-id=0-1&p=f&t=2BpdK8rB5ew8IMc2-0)
 - UI 设计图导出与命名说明：[design/README.md](design/README.md)
 
 > Figma 是当前 UI 与交互的设计源。开发实现以已确认的产品文档、交互清单和 Figma 原型共同为准；发生冲突时，应先完成产品确认并同步更新文档。
 
 ## 项目文档
+
+2026-09-13 本地补齐：完成反馈采用已确认的 Logo 点亮方案；新增首次及 3／7／30 天动效、可编辑关键帧与离线预览。详见[完成动效规范](docs/一件_APP_完成动效规范.md)、[本轮交付与验收](docs/一件_APP_补齐交付与验收_2026-09-13.md)和[Figma 本地免费连接说明](docs/Figma_本地免费连接说明.md)。
+
+Windows 本地工具已配置时可运行 `tools/android.ps1 -PonethingAudit=true assembleDebug`，生成独立“一件 验收”。该包不覆盖已有正式版或 Debug 版；未传该选项时仍使用原 Debug 包名。离线动效预览位于 `docs/motion/preview.html`。
 
 | 文档 | 用途 |
 | --- | --- |

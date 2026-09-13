@@ -1,0 +1,17 @@
+{
+  "method": "JSON bytes / PNG decoded RGBA pixels",
+  "resources": {
+    "complete_streak_3.json": "res/eW.json",
+    "complete_streak_30.json": "res/QX.json",
+    "complete_streak_7.json": "res/s3.json",
+    "complete_success.json": "res/lt.json",
+    "ic_goal_medicine.png": "res/ju.png",
+    "ic_goal_other.png": "res/e7.png",
+    "ic_goal_read.png": "res/7y.png",
+    "ic_goal_sleep.png": "res/DZ.png",
+    "ic_goal_stretch.png": "res/dU.png",
+    "ic_goal_study.png": "res/v3.png",
+    "ic_goal_walk.png": "res/sZ.png",
+    "ic_goal_water.png": "res/bW.png"
+  }
+}

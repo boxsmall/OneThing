@@ -114,7 +114,7 @@ class AccessibilityLayoutTest {
                     initialReminderEnabled = true,
                     initialReminderHour = 20,
                     initialReminderMinute = 0,
-                    onCreate = { _, _, _, _ -> },
+                    onCreate = { _, _, _, _, _ -> },
                     onHistory = {},
                 )
             }
