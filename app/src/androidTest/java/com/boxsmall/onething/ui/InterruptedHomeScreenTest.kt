@@ -1,6 +1,7 @@
 package com.boxsmall.onething.ui
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import com.boxsmall.onething.domain.GoalSnapshot
@@ -22,8 +23,8 @@ class InterruptedHomeScreenTest {
             completions = setOf(today.minusDays(2)),
         )
 
-        composeRule.onNodeWithText("昨天没有完成").assertIsDisplayed()
-        composeRule.onNodeWithText("今天继续。").assertIsDisplayed()
+        composeRule.onNodeWithText("昨天没有记录").assertIsDisplayed()
+        composeRule.onNodeWithText("累计完成 1 天").assertIsDisplayed()
         composeRule.onNodeWithText("当前连续").assertDoesNotExist()
     }
 
@@ -36,9 +37,17 @@ class InterruptedHomeScreenTest {
             completions = setOf(today.minusDays(4)),
         )
 
-        composeRule.onNodeWithText("有几天没有继续了").assertIsDisplayed()
-        composeRule.onNodeWithText("今天回来就好。").assertIsDisplayed()
+        composeRule.onNodeWithText("今天继续").assertIsDisplayed()
+        composeRule.onNodeWithText("累计完成 1 天").assertIsDisplayed()
         composeRule.onNodeWithText("当前连续").assertDoesNotExist()
+    }
+
+    @Test
+    fun clockRollbackBeforeCreationDisablesCompletion() {
+        val today = LocalDate.of(2026, 12, 19)
+        showGoal(today, today.plusDays(1), emptySet())
+        composeRule.onNodeWithText("请检查系统日期").assertIsDisplayed()
+        composeRule.onNodeWithText("我完成了").assertIsNotEnabled()
     }
 
     private fun showGoal(

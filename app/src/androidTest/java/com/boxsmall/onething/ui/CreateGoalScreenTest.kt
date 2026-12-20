@@ -36,9 +36,9 @@ class CreateGoalScreenTest {
             }
         }
 
-        composeRule.onNodeWithText("20:00").assertIsDisplayed()
+        composeRule.onNodeWithText("每天 20:00").assertIsDisplayed()
         composeRule.onNodeWithTag("create-reminder-toggle").performClick()
-        composeRule.onNodeWithText("20:00").assertDoesNotExist()
+        composeRule.onNodeWithText("每天 20:00").assertDoesNotExist()
         composeRule.onNodeWithTag("create-name").performTextInput("Walk 20 minutes")
         composeRule.onNodeWithTag("create-submit").performScrollTo().performClick()
 

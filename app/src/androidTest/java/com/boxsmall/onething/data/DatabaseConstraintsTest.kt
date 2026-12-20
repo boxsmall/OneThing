@@ -11,6 +11,10 @@ import com.boxsmall.onething.data.local.GoalEntity
 import com.boxsmall.onething.data.local.OneThingDatabase
 import com.boxsmall.onething.domain.GoalNamePolicy
 import java.time.LocalDate
+import java.time.LocalTime
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -128,6 +132,81 @@ class DatabaseConstraintsTest {
         assertEquals(today.toEpochDay(), goal?.startEpochDay)
         assertEquals(GoalEntity.ACTIVE_SLOT, goal?.activeSlot)
         assertEquals(listOf(today.toEpochDay()), database.completionDao().getDates(goalId))
+    }
+
+    @Test
+    fun simultaneousEntriesProduceOneReceiptAndUndoReturnsTheOriginalSource() = runBlocking {
+        var day = today
+        val repo = GoalRepository(database, database.goalDao(), database.completionDao(), DateProvider { day })
+        val id = repo.createGoal("喝水")
+        val receipts = listOf("APP", "WIDGET", "NOTIFICATION").map { source ->
+            async { source to repo.completeTodayWithFeedback(source, id, day) }
+        }.awaitAll()
+        val source = receipts.single { it.second != null }.first
+        assertEquals(source, database.completionDao().getSource(id, day.toEpochDay()))
+        assertEquals(1, database.completionDao().countForGoal(id))
+        assertNull(repo.undoToday(id + 1, day))
+        assertEquals(source, repo.undoToday(id, day))
+        assertNull(repo.undoToday(id, day))
+        assertEquals(1, repo.completeTodayWithFeedback("NOTIFICATION", id, day)?.currentStreak)
+        day = day.plusDays(1)
+        assertNull(repo.undoToday(id, today))
+        assertNull(repo.completeTodayWithFeedback("WIDGET", id, today))
+        assertEquals(listOf(today.toEpochDay()), database.completionDao().getDates(id))
+        val replacement = repo.replaceActiveGoal("阅读")
+        assertNull(repo.completeTodayWithFeedback("NOTIFICATION", id, day))
+        assertEquals(0, database.completionDao().countForGoal(replacement))
+    }
+
+    @Test
+    fun backfillChecksClockGoalAndQuotaInTransactionAndCountsForStreakOnlyOnce() = runBlocking {
+        var day = today
+        var time = LocalTime.of(11, 59)
+        val repo = GoalRepository(
+            database, database.goalDao(), database.completionDao(), DateProvider { day }, { time },
+        )
+        val id = repo.createGoal("喝水")
+        assertNull(repo.backfillYesterday(id, day))
+        repo.completeToday()
+        day = today.plusDays(2)
+        assertNull(repo.backfillYesterday(id + 1, day))
+        assertNull(repo.backfillYesterday(id, today))
+        time = LocalTime.NOON
+        assertNull(repo.backfillYesterday(id, day))
+        time = LocalTime.NOON.minusSeconds(1)
+        assertEquals(1, repo.completeTodayWithFeedback("WIDGET", id, day)?.currentStreak)
+        val receipts = List(2) { async { repo.backfillYesterday(id, day) } }.awaitAll()
+        assertEquals(3, receipts.single { it != null }?.currentStreak)
+        val snapshot = requireNotNull(repo.observeActiveGoal().first())
+        assertEquals(setOf(day.minusDays(1)), snapshot.backfillDates)
+        assertEquals(setOf(today, today.plusDays(1), day), snapshot.completionDates)
+        assertEquals("WIDGET", repo.undoToday(id, day))
+        assertEquals(setOf(today, today.plusDays(1)), repo.observeActiveGoal().first()?.completionDates)
+        day = day.plusDays(6)
+        assertNull(repo.backfillYesterday(id, day))
+        day = day.plusDays(1)
+        assertEquals(1, repo.backfillYesterday(id, day)?.currentStreak)
+        val replacement = repo.replaceActiveGoal("阅读")
+        day = day.plusDays(1)
+        assertEquals(1, repo.backfillYesterday(replacement, day)?.currentStreak)
+        assertEquals(2, repo.observeHistory().first().single().backfillDates.size)
+        assertEquals(setOf(day.minusDays(1)), repo.observeActiveGoal().first()?.completionDates)
+    }
+
+    @Test
+    fun endingAfterClockRollbackNeverCutsOffStartOrCompletedDates() = runBlocking {
+        var day = today
+        val repo = GoalRepository(database, database.goalDao(), database.completionDao(), DateProvider { day })
+        val first = repo.createGoal("目标一")
+        day = today.plusDays(2)
+        repo.completeToday()
+        day = today.minusDays(1)
+        assertEquals(true, repo.endActiveGoal())
+        assertEquals(today.plusDays(2).toEpochDay(), database.goalDao().getById(first)?.endEpochDay)
+        val second = repo.createGoal("目标二")
+        day = today.minusDays(2)
+        repo.replaceActiveGoal("目标三")
+        assertEquals(today.minusDays(1).toEpochDay(), database.goalDao().getById(second)?.endEpochDay)
     }
 
     @Test

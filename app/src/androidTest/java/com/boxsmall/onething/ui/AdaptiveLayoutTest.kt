@@ -174,7 +174,7 @@ class AdaptiveLayoutTest {
             }
         }
 
-        composeRule.onNodeWithText("你完成了一段坚持").assertIsDisplayed()
+        composeRule.onNodeWithText("这件事已结束").assertIsDisplayed()
         composeRule.onNodeWithText("开始下一件事").performScrollTo().assertIsDisplayed()
         composeRule.onNodeWithText("查看我的历史 ›").performScrollTo().assertIsDisplayed()
     }
@@ -196,7 +196,7 @@ class AdaptiveLayoutTest {
             }
         }
 
-        composeRule.onNodeWithText("这件事坚持了 1 天").assertIsDisplayed()
+        composeRule.onNodeWithText("目标历时").performScrollTo().assertIsDisplayed()
         composeRule.onNodeWithText("继续坚持").performScrollTo().assertIsDisplayed()
     }
 
@@ -210,9 +210,8 @@ class AdaptiveLayoutTest {
             }
         }
 
-        composeRule.onNodeWithText("今天完成", useUnmergedTree = true).assertIsDisplayed()
-        composeRule.onNodeWithText("连续第 8 天", useUnmergedTree = true).assertIsDisplayed()
-        composeRule.onNodeWithText("明天继续。", useUnmergedTree = true).performScrollTo().assertIsDisplayed()
+        composeRule.onNodeWithText("今天已完成", useUnmergedTree = true).assertIsDisplayed()
+        composeRule.onNodeWithText("明天继续。", useUnmergedTree = true).assertDoesNotExist()
     }
 
     @Composable

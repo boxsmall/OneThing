@@ -29,6 +29,7 @@ class NaturalAlarmDeviceTest {
         val target = ZonedDateTime.now().plusMinutes(2).withSecond(0).withNano(0)
         try {
             manager.cancelAll()
+            app.container.reminderScheduler.resetAfterRestore()
             app.container.goalRepository.endActiveGoal()
             app.container.goalRepository.createGoal("到点提醒验收", "study")
             app.container.settingsStore.updateReminder(true, target.hour, target.minute)

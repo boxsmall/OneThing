@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">在桌面查看今天的目标，轻点一下完成打卡。</string>
+    <string name="widget_create">设定一件事</string>
+    <string name="widget_done">连续 %1$d 天</string>
+    <string name="widget_days">%1$d 天</string>
+    <string name="widget_action_complete">我完成了</string>
+    <string name="widget_check">已完成</string>
+    <string name="widget_today_done">今天已完成</string>
+    <string name="widget_preview">一件</string>
+</resources>

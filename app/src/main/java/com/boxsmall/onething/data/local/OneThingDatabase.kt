@@ -8,13 +8,14 @@ import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 
 @Database(
-    entities = [GoalEntity::class, CompletionEntity::class],
-    version = 3,
+    entities = [GoalEntity::class, CompletionEntity::class, RestoreState::class],
+    version = 4,
     exportSchema = true,
 )
 abstract class OneThingDatabase : RoomDatabase() {
     abstract fun goalDao(): GoalDao
     abstract fun completionDao(): CompletionDao
+    abstract fun restoreStateDao(): RestoreStateDao
 
     companion object {
         val MIGRATION_1_2 = object : Migration(1, 2) {
@@ -30,11 +31,20 @@ abstract class OneThingDatabase : RoomDatabase() {
         val MIGRATION_2_3 = object : Migration(2, 3) {
             override fun migrate(db: SupportSQLiteDatabase) = Unit
         }
+        val MIGRATION_3_4 = object : Migration(3, 4) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE completions ADD COLUMN source TEXT NOT NULL DEFAULT 'APP'")
+                db.execSQL("CREATE TABLE IF NOT EXISTS restore_state (id INTEGER NOT NULL PRIMARY KEY, snapshotSlot INTEGER NOT NULL, settingsPending INTEGER NOT NULL, onboardingCompleted INTEGER NOT NULL, reminderEnabled INTEGER NOT NULL, reminderHour INTEGER NOT NULL, reminderMinute INTEGER NOT NULL, hideWidgetName INTEGER NOT NULL, lastBackfillEpochDay INTEGER)")
+                // Older builds could end a goal before its last record after a clock rollback.
+                db.execSQL("UPDATE goals SET endEpochDay = MAX(endEpochDay, startEpochDay, COALESCE((SELECT MAX(dateEpochDay) FROM completions WHERE goalId = goals.id), startEpochDay)) WHERE endEpochDay IS NOT NULL")
+            }
+        }
+
         fun create(context: Context): OneThingDatabase =
             Room.databaseBuilder(
                 context.applicationContext,
                 OneThingDatabase::class.java,
                 "onething.db",
-            ).addMigrations(MIGRATION_1_2, MIGRATION_2_3).build()
+            ).addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4).build()
     }
 }

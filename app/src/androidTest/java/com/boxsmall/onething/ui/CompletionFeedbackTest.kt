@@ -80,8 +80,21 @@ class CompletionFeedbackTest {
             }
         }
 
-        composeRule.onNodeWithText("连续第 4 天").assertIsDisplayed()
+        composeRule.onNodeWithText("今天已完成").assertIsDisplayed()
         composeRule.waitUntil(timeoutMillis = 4_000) { dismissCount == 1 }
         composeRule.runOnIdle { assertEquals(1, dismissCount) }
+    }
+
+    @Test
+    fun previousDayMilestoneHasNoUndo() {
+        composeRule.setContent {
+            OneThingTheme {
+                CompletionOverlay(currentStreak = 7, onDismiss = {}, previousDay = true,
+                    onUndo = { error("A previous day cannot be undone") })
+            }
+        }
+        composeRule.onNodeWithText("上次打卡时").assertIsDisplayed()
+        composeRule.onNodeWithText("已连续 7 天").assertIsDisplayed()
+        composeRule.onNodeWithTag("overlay-undo").assertDoesNotExist()
     }
 }

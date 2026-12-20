@@ -36,6 +36,7 @@ class ZReminderNavigationDeviceTest {
         runBlocking {
             endActiveGoalIfPresent()
             app.container.settingsStore.completeOnboarding()
+            app.container.settingsStore.setAnalyticsConsent(false)
             app.container.settingsStore.updateReminder(enabled = false, hour = 20, minute = 0)
             app.container.goalRepository.createGoal("通知入口首页")
         }

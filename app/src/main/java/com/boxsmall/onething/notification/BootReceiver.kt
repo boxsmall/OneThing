@@ -4,6 +4,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import com.boxsmall.onething.OneThingApplication
+import com.boxsmall.onething.widget.refreshWidgets
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -17,7 +18,11 @@ class BootReceiver : BroadcastReceiver() {
         val app = context.applicationContext as OneThingApplication
         CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
             try {
-                app.container.refreshReminder()
+                systemUpdate {
+                    app.container.refreshReminder()
+                    app.container.reminderScheduler.restoreSnooze()
+                }
+                refreshWidgets(app)
             } finally {
                 pendingResult.finish()
             }

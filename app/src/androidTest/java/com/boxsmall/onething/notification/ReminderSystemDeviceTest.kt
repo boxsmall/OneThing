@@ -3,6 +3,7 @@ package com.boxsmall.onething.notification
 import android.Manifest
 import android.app.Notification
 import android.app.NotificationManager
+import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.os.Build
@@ -22,6 +23,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -40,6 +42,7 @@ class ReminderSystemDeviceTest {
         }
         runBlocking {
             notifications.cancelAll()
+            app.container.reminderScheduler.resetAfterRestore()
             endActiveGoalIfPresent()
             app.container.settingsStore.updateReminder(enabled = false, hour = 20, minute = 0)
             app.container.refreshReminder()
@@ -74,21 +77,27 @@ class ReminderSystemDeviceTest {
 
         assertTrue(result.notificationPosted)
         assertTrue(result.schedule.scheduled)
-        assertEquals(reminderTime.toLocalDate(), result.schedule.triggerAt?.toLocalDate())
+        assertEquals(app.container.dateProvider.today().plusDays(1), result.schedule.triggerAt?.toLocalDate())
         assertEquals(reminderTime.hour, result.schedule.triggerAt?.hour)
         assertEquals(reminderTime.minute, result.schedule.triggerAt?.minute)
 
         val posted = awaitActiveNotification(ReminderReceiver.NOTIFICATION_ID)
         assertNotNull(posted)
         assertEquals(
-            "今天的一件事",
+            "今天的「设备提醒测试」",
             posted?.notification?.extras?.getCharSequence(Notification.EXTRA_TITLE),
         )
         assertEquals(
-            "留一点时间，完成此刻最重要的目标。",
+            "今天还没打卡，做完后点一下。",
             posted?.notification?.extras?.getCharSequence(Notification.EXTRA_TEXT),
         )
-        assertNotNull(posted?.notification?.contentIntent)
+        val notification = requireNotNull(posted).notification
+        assertEquals(Notification.VISIBILITY_PRIVATE, notification.visibility)
+        assertEquals("今天的一件事", notification.publicVersion.extras.getCharSequence(Notification.EXTRA_TITLE))
+        assertTrue(notification.publicVersion.actions.isNullOrEmpty())
+        assertEquals("我完成了", notification.actions.first().title)
+        assertFalse(ReminderReceiver.executeReminder(context, app, true).notificationPosted)
+        assertNotNull(notification.contentIntent)
         assertEquals(context.packageName, posted?.notification?.contentIntent?.creatorPackage)
 
         val openIntent = ReminderReceiver.openAppIntent(context)
@@ -96,6 +105,86 @@ class ReminderSystemDeviceTest {
         assertTrue(openIntent.flags and Intent.FLAG_ACTIVITY_CLEAR_TOP != 0)
         assertAlarmRegistered()
     }
+
+    @Test
+    fun notificationActionCompletesOnceShowsReceiptAndCanBeUndone() = runBlocking {
+        val goalId = app.container.goalRepository.createGoal("今天走路")
+        app.container.settingsStore.updateReminder(true, 20, 0)
+        val today = app.container.dateProvider.today()
+        assertTrue(ReminderReceiver.executeReminder(context, app, true).notificationPosted)
+        val reminder = requireNotNull(awaitActiveNotification(ReminderReceiver.NOTIFICATION_ID)).notification
+        val target = requireNotNull(reminder.extras.reminderTarget())
+        listOf(
+            target.copy(goalId = goalId + 1),
+            target.copy(epochDay = today.minusDays(1).toEpochDay()),
+            target.copy(generation = target.generation + 1),
+        ).forEach { stale ->
+            ReminderReceiver.executeReminder(context, app, true, Intent(ACTION_COMPLETE).withTarget(stale))
+        }
+        assertTrue(app.container.goalRepository.observeActiveGoal().first()!!.completionDates.isEmpty())
+        reminder.actions.first().actionIntent.send()
+        val deadline = SystemClock.elapsedRealtime() + 5_000
+        var receipt: Notification? = null
+        while (SystemClock.elapsedRealtime() < deadline && receipt == null) {
+            receipt = notifications.activeNotifications.firstOrNull {
+                it.id == ReminderReceiver.NOTIFICATION_ID && it.notification.actions.isNullOrEmpty()
+            }?.notification
+            if (receipt == null) SystemClock.sleep(50)
+        }
+        assertEquals("已完成 · 连续第 1 天", receipt?.extras?.getCharSequence(Notification.EXTRA_TITLE))
+        assertEquals(2_000L, requireNotNull(receipt).timeoutAfter)
+        assertEquals(setOf(today), app.container.goalRepository.observeActiveGoal().first()!!.completionDates)
+        assertNull(app.container.completeToday("NOTIFICATION", goalId, today, target.generation))
+        val removalDeadline = SystemClock.elapsedRealtime() + 5_000L
+        while (SystemClock.elapsedRealtime() < removalDeadline &&
+            notifications.activeNotifications.any { it.id == ReminderReceiver.NOTIFICATION_ID }
+        ) SystemClock.sleep(100)
+        assertFalse(notifications.activeNotifications.any { it.id == ReminderReceiver.NOTIFICATION_ID })
+        assertEquals("NOTIFICATION", app.container.goalRepository.undoToday(goalId, today))
+    }
+
+    @Test
+    fun snoozeSurvivesRearmingAndStopsOnCompletionWithoutChangingDailyTime() = runBlocking {
+        val now = ZonedDateTime.now()
+        assumeTrue("The one-hour option is deliberately unavailable after 23:00", now.hour < 23)
+        val settingsStore = app.container.settingsStore
+        val original = settingsStore.settings.first()
+        val container = app.container
+        try {
+            settingsStore.restoreSettings(original.copy(
+                reminderEnabled = true, reminderHour = 17, reminderMinute = 11,
+                snoozeDate = null, snoozeCountToday = 0,
+            ))
+            val goalId = container.goalRepository.createGoal("延后测试")
+            assertTrue(ReminderReceiver.executeReminder(context, app, true).notificationPosted)
+            val notice = requireNotNull(awaitActiveNotification(ReminderReceiver.NOTIFICATION_ID)).notification
+            val current = requireNotNull(notice.extras.reminderTarget())
+            assertEquals("约 1 小时后提醒", notice.actions.last().title)
+            notice.actions.last().actionIntent.send()
+            val deadline = SystemClock.elapsedRealtime() + 5_000
+            while (pendingSnooze() == null && SystemClock.elapsedRealtime() < deadline) SystemClock.sleep(50)
+            assertNotNull(pendingSnooze())
+            val after = settingsStore.settings.first()
+            assertEquals(17, after.reminderHour)
+            assertEquals(11, after.reminderMinute)
+            assertEquals(1, ReminderPolicy.snoozeCount(after, now.toLocalDate()))
+            ReminderReceiver.executeReminder(context, app, true, Intent(ACTION_SNOOZE).withTarget(current))
+            assertEquals(1, settingsStore.settings.first().snoozeCountToday)
+            container.refreshReminder()
+            container.reminderScheduler.restoreSnooze()
+            assertNotNull(pendingSnooze())
+            assertNotNull(container.completeToday("APP", goalId, now.toLocalDate(), current.generation))
+            container.refreshReminder()
+            assertNull(pendingSnooze())
+        } finally {
+            settingsStore.restoreSettings(original)
+        }
+    }
+
+    private fun pendingSnooze(): PendingIntent? = PendingIntent.getBroadcast(
+        context, 1002, Intent(context, ReminderReceiver::class.java).setAction(ACTION_REPEAT),
+        PendingIntent.FLAG_NO_CREATE or PendingIntent.FLAG_IMMUTABLE,
+    )
 
     private fun awaitActiveNotification(id: Int): StatusBarNotification? {
         repeat(20) {

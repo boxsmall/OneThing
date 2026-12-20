@@ -5,9 +5,15 @@ import java.util.Locale
 
 object GoalNamePolicy {
     const val MAX_VISIBLE_CHARACTERS = 20
+    const val MAX_INPUT_UNITS = 2048
+
+    fun isValidInput(rawName: String): Boolean = rawName.isNotBlank() &&
+        rawName.trim().length <= MAX_INPUT_UNITS && '\u0000' !in rawName &&
+        '\n' !in rawName && '\r' !in rawName && visibleLength(rawName.trim()) <= MAX_VISIBLE_CHARACTERS
 
     fun normalize(rawName: String): String {
         val normalized = rawName.trim()
+        require(normalized.length <= MAX_INPUT_UNITS && '\u0000' !in normalized) { "Invalid goal name" }
         require(normalized.isNotBlank()) { "Goal name cannot be blank" }
         require('\n' !in normalized && '\r' !in normalized) { "Goal name must be one line" }
         require(visibleLength(normalized) <= MAX_VISIBLE_CHARACTERS) {

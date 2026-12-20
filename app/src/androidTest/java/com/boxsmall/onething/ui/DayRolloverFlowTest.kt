@@ -21,6 +21,7 @@ class DayRolloverFlowTest {
         val container = AppContainer(InstrumentationRegistry.getInstrumentation().targetContext, DateProvider { date })
         val vm = MainViewModel(container)
         runBlocking {
+            container.settingsStore.setAnalyticsConsent(false)
             container.settingsStore.completeOnboarding()
             container.settingsStore.updateReminder(false, 20, 0)
             container.goalRepository.endActiveGoal()
@@ -41,7 +42,7 @@ class DayRolloverFlowTest {
             rule.runOnUiThread { vm.completeToday() }
             waitText("今天已完成")
             rule.runOnUiThread { vm.dismissCelebration(); date = date.plusDays(3); vm.refreshSystemState() }
-            waitText("有几天没有继续了")
+            waitText("今天继续")
             rule.onNodeWithContentDescription("设置").assertHasClickAction()
             rule.runOnUiThread { vm.completeToday() }
             waitText("今天已完成")

@@ -67,7 +67,7 @@ class AccessibilityLayoutTest {
         assertTrue(aboutBounds.right - aboutBounds.left <= 521.dp)
         assertTrue(aboutBounds.left >= 39.dp)
         assertTrue(aboutBounds.right <= 561.dp)
-        composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("返回设置"))
+        composeRule.onNodeWithText("返回设置").performScrollTo()
         composeRule.onNodeWithText("返回设置").assertIsDisplayed()
     }
 
@@ -96,8 +96,8 @@ class AccessibilityLayoutTest {
         }
 
         composeRule.onNodeWithContentDescription("返回").assertHasClickAction()
-        composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("系统提醒保障"))
-        composeRule.onNodeWithText("系统提醒保障").assertIsDisplayed()
+        composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("检查系统提醒设置"))
+        composeRule.onNodeWithText("检查系统提醒设置").assertIsDisplayed()
         composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("结束这件事"))
         composeRule.onNodeWithText("结束这件事").assertIsDisplayed()
         composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("返回首页"))
@@ -211,10 +211,10 @@ class AccessibilityLayoutTest {
         }
 
         composeRule.onNodeWithContentDescription("提醒通知").assertIsDisplayed()
-        composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("系统提醒保障"))
-        composeRule.onNodeWithText("系统提醒保障").performClick()
-        composeRule.onNodeWithText("确保提醒准时").assertIsDisplayed()
-        composeRule.onNodeWithText("打开系统设置").assertHasClickAction().performClick()
+        composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("检查系统提醒设置"))
+        composeRule.onNodeWithText("检查系统提醒设置").performClick()
+        composeRule.onNodeWithText("01　允许自启动").performScrollTo().assertIsDisplayed()
+        composeRule.onNodeWithText("打开系统设置").performScrollTo().assertHasClickAction().performClick()
         composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("关于一件"))
         composeRule.onNodeWithText("关于一件").performClick()
         composeRule.onNodeWithContentDescription("在浏览器中打开 GitHub 项目")

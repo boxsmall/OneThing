@@ -14,7 +14,9 @@ class AppNavigationTest {
     fun primaryPagesReturnToTheirExpectedParent() {
         assertEquals(AppPage.HOME, backDestination(AppPage.RECORD, AppPage.HOME))
         assertEquals(AppPage.HOME, backDestination(AppPage.SETTINGS, AppPage.HOME))
-        assertEquals(AppPage.SETTINGS, backDestination(AppPage.ABOUT, AppPage.HOME))
+        listOf(AppPage.ABOUT, AppPage.PRIVACY, AppPage.BACKUP).forEach {
+            assertEquals(AppPage.SETTINGS, backDestination(it, AppPage.HOME))
+        }
         assertEquals(AppPage.HOME, backDestination(AppPage.END_RESULT, AppPage.HOME))
     }
 

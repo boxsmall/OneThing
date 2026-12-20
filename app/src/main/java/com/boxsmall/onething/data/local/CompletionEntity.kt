@@ -1,5 +1,6 @@
 package com.boxsmall.onething.data.local
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
@@ -26,4 +27,6 @@ data class CompletionEntity(
     val goalId: Long,
     val dateEpochDay: Long,
     val completedAtMillis: Long,
+    @ColumnInfo(defaultValue = "'APP'")
+    val source: String = "APP",
 )

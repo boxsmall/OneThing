@@ -17,6 +17,13 @@ class GoalNamePolicyTest {
     }
 
     @Test
+    fun draftValidationMatchesThePersistedName() {
+        listOf("   ", "  " + "一".repeat(20), "二".repeat(21), "多\n行", "📚 15 分钟", "坏\u0000字符", "e" + "\u0301".repeat(2048)).forEach { draft ->
+            assertEquals(runCatching { GoalNamePolicy.normalize(draft) }.isSuccess, GoalNamePolicy.isValidInput(draft))
+        }
+    }
+
+    @Test
     fun composedEmojiCountsAsOneVisibleCharacter() {
         assertEquals(1, GoalNamePolicy.visibleLength("👨‍👩‍👧‍👦"))
     }

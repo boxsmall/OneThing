@@ -35,7 +35,7 @@ class GoalIconPersistenceTest {
             db.version = 1
         }
         val db = Room.databaseBuilder(context, OneThingDatabase::class.java, name)
-            .addMigrations(OneThingDatabase.MIGRATION_1_2, OneThingDatabase.MIGRATION_2_3).build()
+            .addMigrations(OneThingDatabase.MIGRATION_1_2, OneThingDatabase.MIGRATION_2_3, OneThingDatabase.MIGRATION_3_4).build()
         try {
             assertEquals("已有目标", db.goalDao().getActive()!!.name)
             assertEquals("other", db.goalDao().getActive()!!.iconKey)

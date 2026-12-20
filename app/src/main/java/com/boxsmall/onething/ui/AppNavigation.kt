@@ -6,6 +6,8 @@ internal enum class AppPage {
     HISTORY,
     SETTINGS,
     ABOUT,
+    PRIVACY,
+    BACKUP,
     END_RESULT,
 }
 
@@ -17,6 +19,6 @@ internal fun backDestination(
     AppPage.RECORD -> AppPage.HOME
     AppPage.HISTORY -> historyReturnPage
     AppPage.SETTINGS -> AppPage.HOME
-    AppPage.ABOUT -> AppPage.SETTINGS
+    AppPage.PRIVACY, AppPage.BACKUP, AppPage.ABOUT -> AppPage.SETTINGS
     AppPage.END_RESULT -> AppPage.HOME
 }

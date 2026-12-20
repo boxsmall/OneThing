@@ -43,6 +43,13 @@ plugins {
     alias(libs.plugins.room)
 }
 
+// Only the production variant can include the SDK. No private OpenAPI credentials belong here.
+val enableUmeng = providers.gradleProperty("onethingUmeng").orNull == "true"
+val umengAppKey = if (enableUmeng) providers.environmentVariable("ONETHING_UMENG_APP_KEY").orNull.orEmpty() else ""
+require(!enableUmeng || Regex("[a-zA-Z0-9]{24}").matches(umengAppKey)) {
+    "Set ONETHING_UMENG_APP_KEY to the Android application AppKey for an analytics release."
+}
+
 android {
     namespace = "com.boxsmall.onething"
     compileSdk = 36
@@ -51,8 +58,9 @@ android {
         applicationId = "com.boxsmall.onething"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.2.0"
+        versionCode = 5
+        versionName = "1.3.0"
+        buildConfigField("boolean", "ANALYTICS_AVAILABLE", "false")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
@@ -81,6 +89,8 @@ android {
             resValue("string", "app_name", if (isolatedAudit) "一件 验收" else "一件 Debug")
         }
         release {
+            buildConfigField("boolean", "ANALYTICS_AVAILABLE", enableUmeng.toString())
+            if (enableUmeng) buildConfigField("String", "UMENG_APP_KEY", "\"$umengAppKey\"")
             if (hasCompleteReleaseSigning) {
                 signingConfig = signingConfigs.getByName("release")
             }
@@ -93,9 +103,24 @@ android {
         }
         create("releaseAudit") {
             initWith(getByName("release"))
+            buildConfigField("boolean", "ANALYTICS_AVAILABLE", "false")
+            buildConfigField("String", "UMENG_APP_KEY", "\"\"")
             applicationIdSuffix = ".releaseaudit"
             resValue("string", "app_name", "一件 发布验收")
             matchingFallbacks += listOf("release")
+        }
+    }
+
+    sourceSets {
+        getByName("debug").kotlin.directories.add("src/noAnalytics/java")
+        getByName("releaseAudit").kotlin.directories.add("src/noAnalytics/java")
+        getByName("release").apply {
+            if (enableUmeng) {
+                kotlin.directories.add("src/withAnalytics/java")
+                manifest.srcFile("src/withAnalytics/AndroidManifest.xml")
+            } else {
+                kotlin.directories.add("src/noAnalytics/java")
+            }
         }
     }
 
@@ -141,6 +166,11 @@ dependencies {
     val composeBom = platform(libs.androidx.compose.bom)
 
     implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.glance.widget)
+    if (enableUmeng) {
+        add("releaseImplementation", libs.umeng.common)
+        add("releaseImplementation", libs.umeng.asms)
+    }
     implementation(libs.lottie.compose)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.ktx)
